@@ -42,7 +42,7 @@ The installer app package's `Contents` folder contains:
 
 - `/Resources/TFFlang.icns`: You can change that to your country's flag in Photoshop or just use the generic 10.4Fx icon.
 
-- `Info.plist`: Change strings inside to the TFF version that is supported.
+- `Info.plist`: Change strings inside to the 10.4Fx version that is supported.
 
 - An executable named something like `TenFourFox de`, etc. (change name to your language code). This is the executable that starts `bash` and the AppleScript.
 
