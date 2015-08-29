@@ -6,9 +6,9 @@ Our Github-based wiki contains documentation applying to TenFourFox 38 and subse
 
 * [[Download the QuickTime Enabler|QuickTimeEnabler]]
 * [[Which G4 version, 7400 or 7450?|WhichVersion]]
+* [[Webcam compatibility|VideoDeviceSupport]]
 * [[Why don't plugins work?|PluginsNoLongerSupported]]
 * [[Cryptographic hashes to verify your browser|Hashes]]
-* [[Webcam compatibility|VideoDeviceSupport]]
 
 * Developer documentation:
     * [[Parity support levels|Parity]]
