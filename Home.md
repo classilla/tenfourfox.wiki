@@ -16,3 +16,5 @@ Our Github-based wiki contains documentation applying to TenFourFox 38 and subse
     * How to compile the browser:
         * [[TenFourFox 38|HowToBuild38]]
     * [[How to localize the browser|Localization]]
+
+For documentation on versions prior to TenFourFox 38, you can download local copies of [our old Google Code wikidocs](https://github.com/classilla/tenfourfox/tree/wiki). They are not supported or updated.
