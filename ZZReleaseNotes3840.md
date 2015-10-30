@@ -1,6 +1,6 @@
-# Release notes for TenFourFox 38.3.0
+# Release notes for TenFourFox 38.4.0
 
-38.3.0 is a security and bugfix update for TenFourFox 38. Please read the release notes below for important information on using the browser. We may periodically revise this document with late-breaking information, so check back for updates if you have difficulty.
+38.4.0 is a security and bugfix update for TenFourFox 38. Please read the release notes below for important information on using the browser. We may periodically revise this document with late-breaking information, so check back for updates if you have difficulty.
 
 ## System requirements
 
