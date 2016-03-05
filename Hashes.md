@@ -8,7 +8,7 @@ To check the hash for your file, download it from SourceForge, but do not decomp
 
     openssl dgst -ripemd160 
 
-Drag the `.zip` file you downloaded into the Terminal window. Its path will be added to the command. Now press RETURN in the Terminal window. You should see a result like this:
+_Type a single space after the text above._ Then, drag the `.zip` file you downloaded into the Terminal window. Its path will be added to the command. Now press RETURN in the Terminal window. You should see a result like this:
 
     RIPEMD160(TenFourFox7450-31.2.0.app.zip)= e6637dff473f68d2b4a4b6b920c70183d8658dea
 
@@ -18,6 +18,16 @@ Only the last two versions are displayed. You should always use the most current
 
 ## Stable release hashes
 
+### TenFourFox 38.7.0
+
+<pre>
+RIPEMD160(TenFourFoxG3-38.7.0.app.zip)= 664f4934e4d06b1cf291f0de1d0d14757d26c33b
+RIPEMD160(TenFourFox7400-38.7.0.app.zip)= d10aea8b913e7cafe9cbd58eab8dd000f221cc32
+RIPEMD160(TenFourFox7450-38.7.0.app.zip)= 6b4a22453c5c9c0bd339a874009840b97f462343
+RIPEMD160(TenFourFoxG5-38.7.0.app.zip)= 1116564d5a09c3ddd74d6b5fb9fab5d42b8a27ee
+RIPEMD160(TenFourFox38E-changesets-20160302.zip)= bcdfb1cd6428662f52fef2b2286bc22ad4ee8639
+</pre>
+
 ### TenFourFox 38.6.1
 
 <pre>
@@ -26,16 +36,6 @@ RIPEMD160(TenFourFox7400-38.6.1.app.zip)= 89f8eb1b925e4b4ef00d5010b22320f6e8a83a
 RIPEMD160(TenFourFox7450-38.6.1.app.zip)= 9118c6c3d54ddc35d9f09c06216720abeb0eb781
 RIPEMD160(TenFourFoxG5-38.6.1.app.zip)= 5175551f20e835c61319162392c0f2676a266aa3
 RIPEMD160(TenFourFox38E-changesets-20160213.zip)= bcdfb1cd6428662f52fef2b2286bc22ad4ee8639
-</pre>
-
-### TenFourFox 38.6.0
-
-<pre>
-RIPEMD160(TenFourFoxG3-38.6.0.app.zip)= 5d2acb3eee1465f10fb6dc61c0a0aea58714b324
-RIPEMD160(TenFourFox7400-38.6.0.app.zip)= 54ca0260de9e5aad49aab54c364e268d67a98466
-RIPEMD160(TenFourFox7450-38.6.0.app.zip)= aa9bd9218ec469248744c0e3f34af62beaaa6eda
-RIPEMD160(TenFourFoxG5-38.6.0.app.zip)= 45da0da759a2c15ce7ff66132387ab26b1c8a386
-RIPEMD160(TenFourFox38E-changesets-20160119.zip)= 36e4de484b6f179d8ee14d1085d0763433f59c5d
 </pre>
 
 ## Unstable release hashes
