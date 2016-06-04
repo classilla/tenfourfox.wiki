@@ -8,7 +8,7 @@ To check the hash for your file, download it from SourceForge, but do not decomp
 
     openssl dgst -ripemd160 
 
-_Type a single space after the text above._ Then, drag the `.zip` file you downloaded into the Terminal window. Its path will be added to the command. Now press RETURN in the Terminal window. You should see a result like this:
+_Type a single space after the text above._ Then, drag the `.zip` file you downloaded into the Terminal window. Its path will be added to the command. Press RETURN in the Terminal window. You should see a result like this:
 
     RIPEMD160(TenFourFox7450-31.2.0.app.zip)= e6637dff473f68d2b4a4b6b920c70183d8658dea
 
@@ -18,6 +18,16 @@ Only the last two versions are displayed. You should always use the most current
 
 ## Stable release hashes
 
+### TenFourFox 38.9.0
+
+<pre>
+RIPEMD160(TenFourFoxG3-38.9.0.app.zip)= f18648d82d2313ceba9b909bb4021f703c871d03
+RIPEMD160(TenFourFox7400-38.9.0.app.zip)= ff26e0c3cae5c2744d978b8cd34702b948e19608
+RIPEMD160(TenFourFox7450-38.9.0.app.zip)= 973f5154f9107dd2feca7cf8afd6803bf28b2a55
+RIPEMD160(TenFourFoxG5-38.9.0.app.zip)= 6e899a4b81dfa42f6715f479c6170d1ddafd164d
+RIPEMD160(TenFourFox38E-changesets-20160603.zip)= 08f05d86bbe5eaf15be974364c2e9e47e27b2d3e
+</pre>
+
 ### TenFourFox 38.8.0
 
 <pre>
@@ -26,16 +36,6 @@ RIPEMD160(TenFourFox7400-38.8.0.app.zip)= e78b3b6f4b7606b082ccb51fe0fd12e58c1de9
 RIPEMD160(TenFourFox7450-38.8.0.app.zip)= fe6d2e225e92e5d8ae19be9b6261cb59ff8186ec
 RIPEMD160(TenFourFoxG5-38.8.0.app.zip)= fa45271000cda5c8c547858b4e39afe0468beea8
 RIPEMD160(TenFourFox38E-changesets-20160421.zip)= c3d08e3f1be4979cd171f1487cad84d1b7308cad
-</pre>
-
-### TenFourFox 38.7.0
-
-<pre>
-RIPEMD160(TenFourFoxG3-38.7.0.app.zip)= 664f4934e4d06b1cf291f0de1d0d14757d26c33b
-RIPEMD160(TenFourFox7400-38.7.0.app.zip)= d10aea8b913e7cafe9cbd58eab8dd000f221cc32
-RIPEMD160(TenFourFox7450-38.7.0.app.zip)= 6b4a22453c5c9c0bd339a874009840b97f462343
-RIPEMD160(TenFourFoxG5-38.7.0.app.zip)= 1116564d5a09c3ddd74d6b5fb9fab5d42b8a27ee
-RIPEMD160(TenFourFox38E-changesets-20160302.zip)= bcdfb1cd6428662f52fef2b2286bc22ad4ee8639
 </pre>
 
 ## Unstable release hashes
