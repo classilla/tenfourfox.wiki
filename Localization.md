@@ -125,6 +125,8 @@ Some strings differ from the Intel Firefox version because we have our own updat
 
 * `chrome/`(language)`/locale/`(language)`/global/videocontrols.dtd`: instead of `<!ENTITY error.srcNotSupported "Video format or MIME type is not supported.">` use `<!ENTITY error.srcNotSupported "To play, ensure QuickTime Enabler is installed, then right-click and select Open Media in QuickTime.">` in your language.
 
+* `browser/chrome/`(language)`/locale/browser/TenFourFox.dtd` and `TenFourFox.properties` contain strings of features to be added to TFF at a later stage. Copy these files over from 10.4Fx and translate the strings to your language.
+
 * `browser/chrome/`(language)`/locale/browser/aboutDialog.dtd`: this is TenFourFox's own dialog, so use that instead of the Intel Firefox version which is incompatible. Translate the strings (it's sufficient to translate the strings that are actually shown in TenFourFox; we don't use the update mechanism in the dialog).
  
      In Aurora/Alpha versions, the About dialog will show different strings. Check that you translated all of them, or just leave them in English since this version isn't for general release anyway.
