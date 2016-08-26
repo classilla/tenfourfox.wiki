@@ -1,4 +1,4 @@
-# Release notes for TenFourFox 45.3.0 beta 1
+# Release notes for TenFourFox 45.3.0 beta 2
 
 **This is a beta version of TenFourFox. It is intended for use by testers and advanced users. Regular users should use 38.10.0 during the beta testing period.**
 
@@ -58,6 +58,10 @@ You can also download videos for separate viewing using [Perian](http://www.peri
 
 * All standard supported features from Firefox ESR 45, including additional HTML and CSS features, search suggestions from the awesome bar, enhanced security, improvements to JavaScript, improved developer tools and wider font support.
 * Full support for ECMAScript Internationalization API ([issue 304](/classilla/tenfourfox/issues/304)).
+
+## Fixed in this beta version of TenFourFox
+
+* Video frameskipping has been fixed.
 
 ## Known issues specific to this beta version of TenFourFox
 
