@@ -1,6 +1,6 @@
 # Why aren't plugins supported in TenFourFox? Why can't I use Flash?
 
-One of the controversial decisions made in TenFourFox (henceforth 10.4Fx) 6.0 was to disable plugin support, which includes Flash, QuickTime, PDF plugins and other specific kinds of functionality. This page is to explain why and to give you safer options.
+One of the controversial decisions made way back in TenFourFox (henceforth 10.4Fx) 6.0 was to disable plugin support, which includes Flash, QuickTime, PDF plugins and other specific kinds of functionality. This page is to explain why and to give you safer options.
 
 ## Plugins (unsupported) versus add-ons (mostly supported)
 
@@ -24,20 +24,21 @@ The final nail in the coffin, however, is that even when working properly many s
 
 ## Towards a plugin-free future
 
-TenFourFox survives on the volunteer work of its maintainers. It is already a large workload to maintain the browser's compatibility with Mac OS X 10.4, 10.5 and PowerPC in general, and in the not-too-distant future Mozilla will not support 10.6 either which will add to the burden.
-
+TenFourFox survives on the volunteer work of its maintainers and it is already a large workload to maintain the browser's compatibility with Mac OS X 10.4, 10.5 and PowerPC in general.
 It doesn't make good use of our resources, then, to try to get legacy code that is not under our control to operate within the moving target that is Mozilla plugin support, especially now that Mozilla has dramatically increased the speed at which they release new versions. And even if we did get them to work, because we don't control the code behind them we continue to risk exposing ourselves and our users to insecure software that will become less and less compatible and more and more vulnerable with time.
 
-With TenFourFox, we're concentrating on optimizing open alternatives that can run within the browser, such as faster JavaScript, faster browser-generated graphics and faster WebM HTML5 video. As Mozilla adds more interactive HTML5 features to Firefox, many of these features will appear in 10.4Fx, superseding the need for plugins.
+With TenFourFox, we're concentrating on optimizing open alternatives that can run within the browser, such as faster JavaScript, faster browser-generated graphics and faster WebM HTML5 video. As Mozilla adds more interactive HTML5 features to Firefox, many of these features will appear in 10.4Fx, superseding the need for plugins for those features.
 
 ## What can I use to replace Flash and QuickTime right now?
 
 There will still be some content you can't view without a Flash plugin in the browser. Some of it can be worked around.
 
 * TenFourFox can open some videos and audio files in QuickTime Player directly using the [[QuickTime Enabler|QuickTimeEnabler]]. This is compatible with many HTML5 video and audio files, and YouTube. 
-    * If you have a fast-enough G4 or G5, you can also view many YouTube videos using TenFourFox's built-in HTML5 WebM video support, which is supported. Not all videos are available in WebM, and WebM videos are generally not available in high definition.
+    * If you have a fast-enough G4 or G5, you can also view many YouTube videos using TenFourFox's built-in HTML5 WebM video support, which is supported. Not all videos are available in WebM, and WebM video playback may be much slower in high definition.
     * For other video files, you can use any of the available Firefox YouTube or Flash video download extensions, and view the media files off-line with [Perian for QuickTime](http://www.perian.org/) (or QuickTime itself for codecs QT supports).
     * For other audio files, download the audio file and play it in QuickTime Player.
 * For PDF documents, TenFourFox 38 and up can preview them in the browser. You can always download and view them in Preview or Adobe Reader as well.
 
-We welcome other plugin-free suggestions in the comments. Thanks for your understanding and helping us work towards preserving the long-term longevity of the Power Mac platform. The more functional code we have under the control of the community, the longer our Macs will be serviceable and useful. This means eliminating proprietary software in favour of open solutions is a must for future maintainability, and dropping plugin support, while painful now, will pay off handsomely later. 
+For those sites that cannot be worked around, a tool such as [SandboxSafari](http://www.floodgap.com/software/sandboxsafari/) may make it safer to run plugins outside of TenFourFox, but the method it uses may not be able to mitigate all security concerns, and we do not offer technical support for this option.
+
+We welcome other plugin-free suggestions. Thanks for your understanding and helping us work towards preserving the long-term longevity of the Power Mac platform. The more functional code we have under the control of the community, the longer our Macs will be serviceable and useful, and this means eliminating proprietary software we can't upgrade and improve in favour of open solutions that we can.
