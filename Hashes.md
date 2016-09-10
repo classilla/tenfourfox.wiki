@@ -18,6 +18,16 @@ Only the last two versions are displayed. You should always use the most current
 
 ## Stable release hashes
 
+### TenFourFox 45.4.0
+
+<pre>
+RIPEMD160(TenFourFoxG3-45.4.0.app.zip)= a6b7502945d03410eb34686566d77c56f885d4d7
+RIPEMD160(TenFourFox7400-45.4.0.app.zip)= 9754c35f9628f82f3cd706fc75ce8e2dd1352ed1
+RIPEMD160(TenFourFox7450-45.4.0.app.zip)= ae059e527414a05aae8ae1a8d0e67687029a9a69
+RIPEMD160(TenFourFoxG5-45.4.0.app.zip)= 2af5e69898b67da64f1e04c7017378642fdbd1e7
+RIPEMD160(TenFourFox45E-changesets-20160908.zip)= 9a514a097693c962b2f69be732d174b0689c4243
+</pre>
+
 ### TenFourFox 38.10.0
 
 <pre>
@@ -26,16 +36,6 @@ RIPEMD160(TenFourFox7400-38.10.0.app.zip)= 9182a6f3a604462bdb091c44a3384b0e37d08
 RIPEMD160(TenFourFox7450-38.10.0.app.zip)= dda467f19e73af53919b43d89b6402e091ca3540
 RIPEMD160(TenFourFoxG5-38.10.0.app.zip)= 31cba300666eac64699e3fda0ba3c066cd6cde22
 RIPEMD160(TenFourFox38E-changesets-20160731.zip)= fcad6eab047e0207a09a296681c62d9d675667db
-</pre>
-
-### TenFourFox 38.9.0
-
-<pre>
-RIPEMD160(TenFourFoxG3-38.9.0.app.zip)= f18648d82d2313ceba9b909bb4021f703c871d03
-RIPEMD160(TenFourFox7400-38.9.0.app.zip)= ff26e0c3cae5c2744d978b8cd34702b948e19608
-RIPEMD160(TenFourFox7450-38.9.0.app.zip)= 973f5154f9107dd2feca7cf8afd6803bf28b2a55
-RIPEMD160(TenFourFoxG5-38.9.0.app.zip)= 6e899a4b81dfa42f6715f479c6170d1ddafd164d
-RIPEMD160(TenFourFox38E-changesets-20160603.zip)= 08f05d86bbe5eaf15be974364c2e9e47e27b2d3e
 </pre>
 
 ## Unstable release hashes
