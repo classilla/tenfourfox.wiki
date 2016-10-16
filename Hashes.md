@@ -40,6 +40,16 @@ RIPEMD160(TenFourFox38E-changesets-20160731.zip)= fcad6eab047e0207a09a296681c62d
 
 ## Unstable release hashes
 
+### TenFourFox 45.5.0b2
+
+<pre>
+RIPEMD160(TenFourFoxG3-45.5.0b2.app.zip)= 5015a8aeb108c31b8a1a81d6a1ef3765f2fa0b0a
+RIPEMD160(TenFourFox7400-45.5.0b2.app.zip)= 9af95cbb7ad5569ef7858251bed435827a94bba4
+RIPEMD160(TenFourFox7450-45.5.0b2.app.zip)= 76f6de402496c5539f229de67fdc3f587e38e486
+RIPEMD160(TenFourFoxG5-45.5.0b2.app.zip)= 6e5011cdd042ed222f37a665d8ecc239633e186a
+RIPEMD160(TenFourFox45E-changesets-20161015.zip)= ea7bce12c1e98d459d901f11be1b37b9ceccd590
+</pre>
+
 ### TenFourFox 45.5.0b1
 
 <pre>
@@ -50,12 +60,3 @@ RIPEMD160(TenFourFoxG5-45.5.0b1.app.zip)= c6b4739f3530fd075b01d2a3e441f1f28bc1f3
 RIPEMD160(TenFourFox45E-changesets-20160923.zip)= 0a31ecfecb91b35e0efe3911e1598a2b0d676555
 </pre>
 
-### TenFourFox 45.3.0b2
-
-<pre>
-RIPEMD160(TenFourFoxG3-45.3.0b2.app.zip)= 5435992411cbeea7aa5a907532a8cd1f231b6b0d
-RIPEMD160(TenFourFox7400-45.3.0b2.app.zip)= 71f35c7f6fa369a33a34d0a6813d577ddb6dbd3f
-RIPEMD160(TenFourFox7450-45.3.0b2.app.zip)= 0895f9b20b7876ee862ca65209b06a7a87b53447
-RIPEMD160(TenFourFoxG5-45.3.0b2.app.zip)= 723f34f1355abeb1cb52874a908c16d81dbdeccf
-RIPEMD160(TenFourFox45E-changesets-20160824.zip)= d0679d5746870324ab9c3fa9b28b48efcfb68b0f
-</pre>
