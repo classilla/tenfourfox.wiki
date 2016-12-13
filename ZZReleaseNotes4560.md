@@ -1,6 +1,6 @@
 # Release notes for TenFourFox 45.6.0
 
-45.6.0 is a performance and security upgrade for TenFourFox 45. Please read the release notes below for important information on using the browser. We may periodically revise this document with late-breaking information, so check back for updates if you have difficulty.
+45.6.0 is a performance, bugfix and security upgrade for TenFourFox 45. Please read the release notes below for important information on using the browser. We may periodically revise this document with late-breaking information, so check back for updates if you have difficulty.
 
 ## System requirements
 
