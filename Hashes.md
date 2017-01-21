@@ -21,11 +21,11 @@ Only the last two versions are displayed. You should always use the most current
 ### TenFourFox 45.7.0
 
 <pre>
-RIPEMD160(TenFourFoxG3-45.7.0.app.zip)= 6e460ea0256c32a938d92a0bb23413b874f4c908
-RIPEMD160(TenFourFox7400-45.7.0.app.zip)= 901438e213b4c4e27b968809a2d0f1491eb2c6f3
-RIPEMD160(TenFourFox7450-45.7.0.app.zip)= d7f34675bbe7eecfdb3cbc388069e8962ad3802c
-RIPEMD160(TenFourFoxG5-45.7.0.app.zip)= 95101edb3923929feb1faa6c05c5ff8086e4b2ae
-RIPEMD160(TenFourFox45E-changesets-20170113.zip)= 7e1742f5389b84def870753a72d083c98ff746a0
+RIPEMD160(TenFourFoxG3-45.7.0.app.zip)= 89fb8e8a2e75648b28724ba2bb4400a6368dd6d5
+RIPEMD160(TenFourFox7400-45.7.0.app.zip)= 05ec7cca0a4dbbda09adb4e34740b9f15367e0bd
+RIPEMD160(TenFourFox7450-45.7.0.app.zip)= cec3bdda8a025a84d92fe8523a5c675c1e6aae71
+RIPEMD160(TenFourFoxG5-45.7.0.app.zip)= e20bd75d866bb33eb16ed7009d25ffd07637d074
+RIPEMD160(TenFourFox45E-changesets-20170119.zip)= c04374b403ff6aaf7ca90847b852715ef308aafe
 </pre>
 
 ### TenFourFox 45.6.0
