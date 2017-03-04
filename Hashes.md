@@ -18,6 +18,16 @@ Only the last two versions are displayed. You should always use the most current
 
 ## Stable release hashes
 
+### TenFourFox 45.8.0
+
+<pre>
+RIPEMD160(TenFourFoxG3-45.8.0.app.zip)= 7ea5b7e8cb880227b2dd8dcb7f17201fc4aedc3e
+RIPEMD160(TenFourFox7400-45.8.0.app.zip)= 86ebfbed22faf40582d82824c76fbd34136113ae
+RIPEMD160(TenFourFox7450-45.8.0.app.zip)= 39a944c66fd90dab3de0794438cc837deb3c22bd
+RIPEMD160(TenFourFoxG5-45.8.0.app.zip)= a568c31b3ca1e781ff3f4a8e6ccc067db72e1ca5
+RIPEMD160(TenFourFox45E-changesets-20170303.zip)= 4179e31590fcf9b8fb1a15f59787c13f91d6885e
+</pre>
+
 ### TenFourFox 45.7.0
 
 <pre>
