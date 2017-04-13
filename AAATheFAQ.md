@@ -179,7 +179,7 @@ Tiger users should note that even if an extension works with PowerPC, some may r
 
 ## 1Password does not work with 10.4Fx.
 
-Users have asked Agile to support TenFourFox in 1Password and Agile has refused to support _any_ non-Intel build of Firefox after 3.6, including TenFourFox. If you are unhappy about this policy, please tell them so (especially if you are a paid user). In the meantime, if you absolutely require 1Password support, you are stuck with Firefox 3.6. There is no way, unfortunately, to force 1Password to work with TenFourFox from our end.
+Users have asked AgileBits to support TenFourFox in 1Password and Agile has refused to support _any_ non-Intel build of Firefox after 3.6, including TenFourFox. If you are unhappy about this policy, please tell them so (especially if you are a paid user -- though [ignorant comments like this from their staff](https://discussions.agilebits.com/discussion/77514/i-am-uncertain-where-to-put-this-discussion-tenfourfox-powerpc), who clearly don't know what TenFourFox is and don't care, make it very unlikely they will be of assistance and you should keep that in mind if you're not using the latest and greatest and choose to buy anything in the future from AgileBits). In the meantime, if you absolutely require 1Password support, you are stuck with Firefox 3.6. There is no way, unfortunately, to force 1Password to work with TenFourFox from our end.
 
 ## Gopher sites no longer work in 10.4Fx.
 
