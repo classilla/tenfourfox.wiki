@@ -14,7 +14,8 @@ Our Github-based wiki contains documentation applying to TenFourFox 38 and subse
     * [[Parity support levels|Parity]]
     * [[Technical notes|TechNotes]]
     * How to compile the browser:
-        * [[TenFourFox 45|HowToBuild45]]
+        * [[TenFourFox Feature Parity Releases|HowToBuildFPR]]
+        * [[TenFourFox 45|HowToBuild45]] (deprecated)
         * [[TenFourFox 38|HowToBuild38]] (deprecated)
     * [[How to localize the browser|Localization]]
 
