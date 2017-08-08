@@ -1,7 +1,5 @@
 # Release notes for TenFourFox Feature Parity Release 2
 
-**These are release notes for a beta release and are subject to change.**
-
 TenFourFox FPR2 is a performance, bugfix and security update. Please read the release notes below for important information on using the browser. We may periodically revise this document with late-breaking information, so check back for updates if you have difficulty.
 
 ## System requirements
