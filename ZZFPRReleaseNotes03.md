@@ -1,5 +1,3 @@
-**This document covers a beta release and is subject to change prior to final availability.**
-
 # Release notes for TenFourFox Feature Parity Release 3
 
 TenFourFox FPR3 is a feature, performance, bugfix and security update. Please read the release notes below for important information on using the browser. We may periodically revise this document with late-breaking information, so check back for updates if you have difficulty.
@@ -63,7 +61,6 @@ Please note we cannot offer user support for these alternatives ourselves. [[Her
 ## Fixed in this version of TenFourFox
 
 * All relevant security and stability fixes from Firefox ESR 52.4.0 ([issue 433](/classilla/tenfourfox/issues/433)).
-* A situation where the top menu bar could freeze up on 10.5 systems has been repaired ([issue 72](/classilla/tenfourfox/issues/72)).
 * A workaround has been devised for a bug in Imgur's site sniffer where it would always select a mobile version of their site with the default TenFourFox user agent ([issue 422](/classilla/tenfourfox/issues/422)); the workaround now properly enables the desktop version. Explicitly selecting a mobile user agent from the TenFourFox preference pane will still work as expected.
 * Additional code specific to 10.7+ and 64-bit Intel is disabled or removed to reduce binary size and improve performance ([issue 417](/classilla/tenfourfox/issues/417)).
 
