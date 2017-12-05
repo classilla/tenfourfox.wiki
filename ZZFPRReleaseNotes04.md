@@ -1,3 +1,5 @@
+*This version has been superseded by an [urgent security update](/classilla/tenfourfox/wiki/ZZFPR04ReleaseNotesSPR1)*
+
 # Release notes for TenFourFox Feature Parity Release 4
 
 TenFourFox FPR4 is a feature, performance, bugfix and security update. Please read the release notes below for important information on using the browser. We may periodically revise this document with late-breaking information, so check back for updates if you have difficulty.
