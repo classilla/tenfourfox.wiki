@@ -1,4 +1,4 @@
-*This version has been superseded by an [urgent security update](/classilla/tenfourfox/wiki/ZZFPR04ReleaseNotesSPR1)*
+*This version has been superseded by an [urgent security update](/classilla/tenfourfox/wiki/ZZFPRReleaseNotes04SPR1)*
 
 # Release notes for TenFourFox Feature Parity Release 4
 
