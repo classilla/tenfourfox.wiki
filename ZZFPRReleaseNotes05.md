@@ -2,7 +2,7 @@
 
 *This release is a beta and subject to change*
 
-TenFourFox FPR4 is a performance and security update. Please read the release notes below for important information on using the browser. We may periodically revise this document with late-breaking information, so check back for updates if you have difficulty.
+TenFourFox FPR5 is a performance and security update. Please read the release notes below for important information on using the browser. We may periodically revise this document with late-breaking information, so check back for updates if you have difficulty.
 
 ## System requirements
 
