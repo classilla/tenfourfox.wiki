@@ -18,6 +18,16 @@ Only the last two versions are displayed. You should always use the most current
 
 ## Stable release hashes
 
+### TenFourFox FPR5
+
+<pre>
+RIPEMD160(TenFourFoxDebug-FPR5.app.zip)= 56d0f8cd9336e4fd668b817acd54910299e2f59b
+RIPEMD160(TenFourFoxG3-FPR5.app.zip)= d350b76cabd0521d9f94efbbb2db45bcd69f3b49
+RIPEMD160(TenFourFox7400-FPR5.app.zip)= eda62edac6847e6b9cd0422c06f06be9a132adb1
+RIPEMD160(TenFourFox7450-FPR5.app.zip)= ed19ca70e8e776aaf180290d4a6395a138317b5f
+RIPEMD160(TenFourFoxG5-FPR5.app.zip)= dc4f686506ab6dbf6d88dd8eb1b45a92d5fa2def
+</pre>
+
 ### TenFourFox FPR4 SPR1
 
 <pre>
