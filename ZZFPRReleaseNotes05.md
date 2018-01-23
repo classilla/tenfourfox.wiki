@@ -1,7 +1,5 @@
 # Release notes for TenFourFox Feature Parity Release 5
 
-*This release is a beta and subject to change*
-
 TenFourFox FPR5 is a performance and security update. Please read the release notes below for important information on using the browser. We may periodically revise this document with late-breaking information, so check back for updates if you have difficulty.
 
 ## System requirements
@@ -64,7 +62,7 @@ Please note we cannot offer user support for these alternatives ourselves. [[Her
 
 ## Fixed in this version of TenFourFox
 
-* All relevant security and stability fixes from Firefox ESR 52.6.0 ([issue 457](/classilla/tenfourfox/issues/457)).
+* All relevant security and stability fixes from Firefox ESR 52.6.0 ([issue 457](/classilla/tenfourfox/issues/457)), including additional mitigation for the [Spectre attack](https://tenfourfox.blogspot.com/2018/01/actual-field-testing-of-spectre-on.html) ([issue 459](/classilla/tenfourfox/issues/459)).
 * The impact of inactive and background tabs is reduced ([issue 446](/classilla/tenfourfox/issues/446)).
 * Certain types of animated SVGs now properly display ([issue 374](/classilla/tenfourfox/issues/374)).
 * OCSP checks are disabled for DV certificates ([issue 450](/classilla/tenfourfox/issues/450)), which is consistent with current versions of Firefox and improves TLS performance. OCSP checks still occur for EV certificates.
