@@ -1,5 +1,3 @@
-_These release notes are for a beta version and are subject to change_
-
 # Release notes for TenFourFox Feature Parity Release 6
 
 TenFourFox FPR6 is a feature, bugfix, performance and security update. Please read the release notes below for important information on using the browser. We may periodically revise this document with late-breaking information, so check back for updates if you have difficulty.
@@ -71,6 +69,7 @@ If you don't see your problem here, [[please consult the FAQ|AAATheFAQ]] before 
 * 10.4Fx does not currently support WebGL, WebRTC, the Web Speech API or the webapp runtime, and scripts such as Arabic or Indic requiring glyph reordering or language-specific ligatures may not appear correctly without OpenType or Graphite fonts (see [issue 5](/classilla/tenfourfox/issues/5) for more information).
 * TenFourFox intentionally uses a different chrome for windows and dialogue boxes than prior versions or the official Mac Firefox.
 * Bitmap-only fonts (usually Type 1 PostScript) cannot be used by the 10.4Fx font renderer and are automatically ignored by the browser. A fallback font will be used in their place.
+* Facebook "like" options may appear blank, even though they can still be clicked on and used. This is a technical issue that cannot be easily worked around ([issue 453](/classilla/tenfourfox/issues/453)).
 * Personas and certain custom skins may hide the "traffic light" window buttons, but they are still present and will work if hovered over or clicked on ([issue 247](/classilla/tenfourfox/issues/247)).
 * The "traffic light" buttons are misplaced on private browsing windows if the title bar is enabled (not the default). They function normally otherwise.
 * Not all webcams are supported; in addition, multiple webcams may not all appear depending on how they are connected ([issue 221](/classilla/tenfourfox/issues/221)). [[Here is a list of supported webcam devices.|VideoDeviceSupport]]
