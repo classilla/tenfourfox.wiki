@@ -53,7 +53,7 @@ The installer app package's `Contents` folder contains:
 
 `/dictionaries` ->3)
 
-`/(your language).lproj
+`/(your language).lproj`
 
 1)
 
