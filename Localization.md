@@ -134,7 +134,7 @@ Some strings differ from the Intel Firefox version because we have our own updat
 
 * `browser/chrome/`(language)`/locale/browser/aboutDialog.dtd`: this is TenFourFox's own dialog, so use that instead of the Intel Firefox version which is incompatible. Translate the strings (it's sufficient to translate the strings that are actually shown in TenFourFox; we don't use the update mechanism in the dialog).
  
-     In Aurora/Alpha versions, the About dialog will show different strings. Check that you translated all of them, or just leave them in English since this version isn't for general release anyway.
+     In Aurora/Alpha versions, the About dialog will show different strings. Check that you translated all of them, or just leave them in English since these versions aren't meant for general release anyway.
 
 ## 10. The AppleScript
 
@@ -150,7 +150,7 @@ The script does the following things:
 
 - Quits 10.4Fx if it's running
 
-- Looks for the applications(s) and lets the user choose one if applicable
+- Looks for TFF application(s) installed and lets the user choose one if applicable
 
 - Checks if the browser version is correct (i.e., is one of the version(s) supported by this installer app)
 
