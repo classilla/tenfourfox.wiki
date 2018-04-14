@@ -50,16 +50,18 @@ Please note we cannot offer user support for these alternatives ourselves. [[Her
 
 ## What's new in this version of TenFourFox
 
-* Support for basic adblock ([issue 469](/classilla/tenfourfox/issues/469)), allowing the browser to block many nuisance ads, tracking scripts, cryptominers, adblocker-blockers and other JavaScript-based malware without an add-on. This reduces memory usage, improves browser performance and enhances your privacy and security. If you are using an adblocker add-on, you can continue to do so for additional protection, or disable and remove the add-on and use basic adblock by itself for improved performance. Basic adblock is not enabled by default and is _not intended to be comprehensive_. [Read more about how TenFourFox basic adblock works.](https://tenfourfox.tenderapp.com/kb/general/using-the-tenfourfox-preference-pane)
+* Support for basic adblock ([issue 469](/classilla/tenfourfox/issues/469)), allowing the browser to block many nuisance ads, tracking scripts, cryptominers, adblocker-blockers and other JavaScript-based malware without an add-on. This reduces memory usage, improves browser performance and enhances your privacy and security. If you are using an adblocker add-on, you can continue to do so for additional protection, or disable and remove the add-on and use basic adblock by itself for improved performance. Basic adblock is not enabled by default and is _not_ intended to comprehensively block all advertising content. [Read more about how TenFourFox basic adblock works.](https://tenfourfox.tenderapp.com/kb/general/using-the-tenfourfox-preference-pane)
 * Re-tuned garbage and cycle collection intervals for improved performance ([issue 483](/classilla/tenfourfox/issues/483)).
-* Additional DOM and JavaScript support ([issue 485](/classilla/tenfourfox/issues/485), [issue 488](/classilla/tenfourfox/issues/488)).
-* Additional HTTPS/TLS cipher support ([issue 489](/classilla/tenfourfox/issues/489)), fixing Amtrak and certain other sites.
-* Multiple improvements to HTML, CSS, DOM and JavaScript standards compliance and performance ([issue 399](/classilla/tenfourfox/issues/399), [issue 482](/classilla/tenfourfox/issues/482)).
+* Additional DOM and JavaScript feature support ([issue 485](/classilla/tenfourfox/issues/485), [issue 488](/classilla/tenfourfox/issues/488)).
+* Additional HTTPS/TLS cipher support ([issue 480](/classilla/tenfourfox/issues/480), [issue 489](/classilla/tenfourfox/issues/489)), improving connection security and fixing Amtrak and certain other sites.
+* Multiple improvements to HTML, CSS, DOM and JavaScript standards compliance and performance ([issue 399](/classilla/tenfourfox/issues/399), [issue 482](/classilla/tenfourfox/issues/482), [issue 493](/classilla/tenfourfox/issues/493)).
 
 ## Fixed in this version of TenFourFox
 
 * All relevant security and stability fixes from Firefox ESR 52.8.0 ([issue 491](/classilla/tenfourfox/issues/491)).
-* Updated user agent strings for current versions of iOS, Firefox ESR and Android ([issue 492](/classilla/tenfourfox/issues/492)). You may need to reselect the agent you are currently using from the TenFourFox preference pane to get the updated string installed.
+* A regression causing crashes in complex JavaScript sites has been repaired ([issue 495](/classilla/tenfourfox/issues/495)). This error was first introduced in FPR6.
+* Updated user agent strings for current versions of iOS, Firefox ESR and Android ([issue 492](/classilla/tenfourfox/issues/492)).
+* Favicons from certain sites such as SourceForge no longer corrupt the Bookmarks and History menus ([issue 484](/classilla/tenfourfox/issues/484)). Note that these otherwise unrenderable icons now simply appear blank.
 * Improved performance and additional fonts added to the ATSUI font blacklist ([issue 492](/classilla/tenfourfox/issues/492)), fixing Nerdwallet.
 * RC4 ciphers and SPDY/3.1 are now officially deprecated and disabled by default, and they may be completely removed in a future version of the browser.
 
