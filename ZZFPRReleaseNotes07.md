@@ -59,7 +59,8 @@ Please note we cannot offer user support for these alternatives ourselves. [[Her
 ## Fixed in this version of TenFourFox
 
 * All relevant security and stability fixes from Firefox ESR 52.8.0 ([issue 491](/classilla/tenfourfox/issues/491)).
-* A regression causing crashes in complex JavaScript sites has been repaired ([issue 495](/classilla/tenfourfox/issues/495)). This error was first introduced in FPR6.
+* A regression causing crashes in complex JavaScript sites has been repaired ([issue 495](/classilla/tenfourfox/issues/495)). This bug was first introduced in FPR6.
+* A bug in DOM keyboard events support was repaired ([issue 497](/classilla/tenfourfox/issues/497)), restoring keypress detection for certain sites and JavaScript applications.
 * Updated user agent strings for current versions of iOS, Firefox ESR and Android ([issue 492](/classilla/tenfourfox/issues/492)).
 * Favicons from certain sites such as SourceForge no longer corrupt the Bookmarks and History menus ([issue 484](/classilla/tenfourfox/issues/484)). Note that these otherwise unrenderable icons now simply appear blank.
 * Improved performance and additional fonts added to the ATSUI font blacklist ([issue 492](/classilla/tenfourfox/issues/492)), fixing Nerdwallet.
