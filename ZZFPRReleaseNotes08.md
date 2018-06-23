@@ -1,5 +1,3 @@
-_This document covers a beta release and is subject to change_
-
 # Release notes for TenFourFox Feature Parity Release 8
 
 TenFourFox FPR8 is a feature, bugfix and security update. Please read the release notes below for important information on using the browser. We may periodically revise this document with late-breaking information, so check back for updates if you have difficulty.
@@ -50,7 +48,7 @@ Please note we cannot offer user support for these alternatives ourselves. [[Her
 
 ## What's new in this version of TenFourFox
 
-* Support for same-site cookies ([issue 499](/classilla/tenfourfox/issues/499)), improving security on sites that support them.
+* Support for same-site cookies ([issue 499](/classilla/tenfourfox/issues/499)), improving security on sites that support them. You may need to log out and back into sites to update your cookies. Sites that do not support same-site cookies will function normally.
 
 ## Fixed in this version of TenFourFox
 
