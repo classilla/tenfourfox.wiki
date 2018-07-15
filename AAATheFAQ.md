@@ -302,10 +302,10 @@ System | Performance | VP8 | 144p | 240p | 360p | 480p | Advise
 ------ | ----------- |:---:|:----:|:----:|:----:|:----:| ------
 1.0GHz iMac G4* | n/a | poor | max | | | | MSE on, 144p
 1.33GHz iBook G4 | Reduced | poor | max | | | | MSE on, 144p
-- | Highest | acceptable | good | max | | | MSE off (use VP8)
+ | Highest | acceptable | good | max | | | MSE off (use VP8)
 1.67GHz DLSD PowerBook G4 | n/a | acceptable | good | max | | | MSE off (use VP8)
 2.5GHz Quad G5 | Reduced | good | good | good | max | | MSE on, 360p
-- | Highest | good | good | good | good | max | MSE on, 360p
+ | Highest | good | good | good | good | max | MSE on, 360p
 
 *This machine is not supported for video playback, but is included for comparison purposes.
 
