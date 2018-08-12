@@ -54,14 +54,16 @@ Please note we cannot offer user support for these alternatives ourselves. [[Her
 * Support for native HTML5 date and time picker controls ([issue 405](/classilla/tenfourfox/issues/405)).
 * Improved browser idle time performance ([issue 516](/classilla/tenfourfox/issues/516)) and JavaScript performance ([issue 376](/classilla/tenfourfox/issues/376), [issue 509](/classilla/tenfourfox/issues/509)).
 * Unprefixed CSS column properties, improving standards compliance ([issue 508](/classilla/tenfourfox/issues/508)).
+
 ## What's fixed in this version of TenFourFox
 
 * All relevant security and stability fixes from Firefox ESR 60.2.0 ([issue 512](/classilla/tenfourfox/issues/512)).
+* Geolocation accuracy is now improved when WiFi is available ([issue 361](/classilla/tenfourfox/issues/361)).
 * A crash with media track playback has been fixed (issues [511](/classilla/tenfourfox/issues/511) and [515](/classilla/tenfourfox/issues/515)).
+* A crash with telemetry stubs has been fixed ([issue 334](/classilla/tenfourfox/issues/334)).
 * The font blacklist has been updated ([issue 513](/classilla/tenfourfox/issues/513)), fixing issues with certain Japanese and Typekit fonts. In addition, the blacklist can now also block incompatible fonts being loaded through the CSS Font Loading API.
 * A layout bug with button subelements being split up visually has been fixed ([issue 506](/classilla/tenfourfox/issues/506)), fixing issues with sites such as Twitch and GoDaddy.
 * The internal ICU internationalization library has been updated with security ([issue 502](/classilla/tenfourfox/issues/502)) and timezone fixes ([issue 447](/classilla/tenfourfox/issues/447)).
-* A bug where WiFi scanning could fail has been fixed ([issue 361](/classilla/tenfourfox/issues/361)).
 * A bug with mouse button handling on input elements and certain other internal controls has been fixed ([issue 507](/classilla/tenfourfox/issues/507)).
 * Additional entries added to the built-in basic adblock.
 
