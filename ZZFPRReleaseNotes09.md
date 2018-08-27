@@ -58,6 +58,7 @@ Please note we cannot offer user support for these alternatives ourselves. [[Her
 ## What's fixed in this version of TenFourFox
 
 * All relevant security and stability fixes from Firefox ESR 60.2.0 ([issue 512](/classilla/tenfourfox/issues/512)).
+* Site-specific workarounds for Github ([issue 518](/classilla/tenfourfox/issues/518)) and hosts using Cloudflare RocketLoader ([issue 517](/classilla/tenfourfox/issues/517)).
 * Geolocation accuracy is now improved when WiFi is available ([issue 361](/classilla/tenfourfox/issues/361)).
 * A crash with media track playback has been fixed (issues [511](/classilla/tenfourfox/issues/511) and [515](/classilla/tenfourfox/issues/515)).
 * A crash with telemetry stubs has been fixed ([issue 334](/classilla/tenfourfox/issues/334)).
