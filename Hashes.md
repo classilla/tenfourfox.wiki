@@ -38,6 +38,16 @@ RIPEMD160(TenFourFoxG5-FPR8.app.zip)= c6f2ac97e7ea8570e8898bf79ee232bfa9103129
 
 ## Unstable release hashes
 
+### TenFourFox FPR10b1
+
+<pre>
+RIPEMD160(TenFourFoxDebug-FPR10b1.app.zip)= 0e6495aed6c77d6d07fa001c283145d8f21420c5
+RIPEMD160(TenFourFoxG3-FPR10b1.app.zip)= 2211a29eaf71b5e5d5a5e74b6ad6f19b8a230cbc
+RIPEMD160(TenFourFox7400-FPR10b1.app.zip)= 1be3c1560c54d7462cdd1e6827b4dd454bea7dd9
+RIPEMD160(TenFourFox7450-FPR10b1.app.zip)= 11b82ab46ac701ba9de619fa4bfcb071633d1fd5
+RIPEMD160(TenFourFoxG5-FPR10b1.app.zip)= 613d4f11abfa4f622a2d364c32388e82cd08b079
+</pre>
+
 ### TenFourFox FPR9b3
 
 <pre>
@@ -47,34 +57,3 @@ RIPEMD160(TenFourFox7400-FPR9b3.app.zip)= 2ef5fa13a47c2f8cfb334ac59b93191921b484
 RIPEMD160(TenFourFox7450-FPR9b3.app.zip)= a5e3f3a2ce988d1f33d84266dc02c39e55cbd3d0
 RIPEMD160(TenFourFoxG5-FPR9b3.app.zip)= 408a83ade3dacf3be2b7fec1a0f669c66492d96b
 </pre>
-
-### TenFourFox FPR9b2
-
-<pre>
-RIPEMD160(TenFourFoxDebug-FPR9b2.app.zip)= 19fc045f12ae73816c38041ea801392285c6dd8d
-RIPEMD160(TenFourFoxG3-FPR9b2.app.zip)= 84950f12fe9facd23e41027827c48d910169fc60
-RIPEMD160(TenFourFox7400-FPR9b2.app.zip)= 19f0a7ef0f7978c121d0ee714e1c8ac6fd0bc385
-RIPEMD160(TenFourFox7450-FPR9b2.app.zip)= c9641ffd58397d2c1daaef145b6b491694277a80
-RIPEMD160(TenFourFoxG5-FPR9b2.app.zip)= 38ad0c8bb0126f724681b236005c19bf5c07df13
-</pre>
-
-### TenFourFox FPR9b1
-
-<pre>
-RIPEMD160(TenFourFoxDebug-FPR9b1.app.zip)= 169db5fbb6a784f660c919122d646b1fd8a86cc2
-RIPEMD160(TenFourFoxG3-FPR9b1.app.zip)= a650b8ed2f44fb1b66707ea51b2806e83f32502c
-RIPEMD160(TenFourFox7400-FPR9b1.app.zip)= 4cfe852193be60fad07827193df9fab0ad4c103b
-RIPEMD160(TenFourFox7450-FPR9b1.app.zip)= 2bbfb16299d9d1687232e9965f59867918240658
-RIPEMD160(TenFourFoxG5-FPR9b1.app.zip)= d84b0fa5ef8590ca04548ee52bd49d0f5f73f42e
-</pre>
-
-### TenFourFox FPR8b1
-
-<pre>
-RIPEMD160(TenFourFoxDebug-FPR8b1.app.zip)= 85a628bfe8ce62bf62f394d1b8c38a4eaa0ffb98
-RIPEMD160(TenFourFoxG3-FPR8b1.app.zip)= a56910136248614ca75da8b2f7370f3b6de08d1e
-RIPEMD160(TenFourFox7400-FPR8b1.app.zip)= 12e3fc59d71f0f8aae37e3c8555a75c999ac5a5f
-RIPEMD160(TenFourFox7450-FPR8b1.app.zip)= bd229432868db453a9465260a1a3cf8c775fa6bd
-RIPEMD160(TenFourFoxG5-FPR8b1.app.zip)= 68a69c3e5793efdf08b34fb89b808ef70494712d
-</pre>
-
