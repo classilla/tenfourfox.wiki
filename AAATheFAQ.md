@@ -223,7 +223,7 @@ To enable basic adblock, go to Preferences, click TenFourFox, and check "Enable 
  
 ## Does 10.4Fx support Firefox add-ons?
 
-Yes, if they are compatible with Firefox 45 and do not require an Intel Macintosh. While many current versions of add-ons require later versions of Firefox, older versions will generally function, and you can still find these older versions from [Mozilla Add-ons](https://addons.mozilla.org/). We offer [an archive of these add-ons](https://sourceforge.net/projects/tenfourfox/files/addons/archive/), though we do not support them.
+Yes, if they are compatible with Firefox 45 and do not require an Intel Macintosh. While many current versions of add-ons require later versions of Firefox, older versions will generally function, and at least for the time being you can still find these older versions from [Mozilla Add-ons](https://addons.mozilla.org/). We offer [an archive of these add-ons](https://sourceforge.net/projects/tenfourfox/files/addons/archive/), though we do not support them.
 
 Note that adding large numbers of add-ons will make your browser *slower*, and a badly-coded add-on may cause your browser to act in unexpected ways. If the browser starts acting incorrectly, consider temporarily disabling or removing add-ons to isolate the problem. You can view the addons that are installed and disable or uninstall them as necessary by going to Tools, Add-ons.
 
@@ -269,45 +269,32 @@ Here are some general tips for improving performance:
 * **Systems slower than 1.25GHz are likely to perform badly.** Although video may play on these computers, we don't support them, and we strongly recommend a G5 for HTML5 video.
 * **Make sure you have sufficient RAM installed.** If you have less than 1GB of RAM, your computer is likely to swap other programs out (especially on 10.5), which will slow video playback further. We recommend at least 1.5GB.
 * **Don't let the video autoplay.** This will cause the browser to dramatically slow while it tries to load the page _and_ play the video at the same time. **Click _once_ anywhere on the video to pause it and let the rest of the page load**, and _then_ click once on the video to start it again. Or, you can use any of the Firefox autoplay disabler extensions which will do this automatically.
+* **Consider reducing video quality** (see the next question).
 * **Close unnecessary tabs and windows.** If you have many tabs or windows open and loaded, the browser must service them too, which can steal CPU time from playing the video.
 * **Don't make the window too big.** On a wide screen you may be tempted to make the browser window fill it, but YouTube will then faithfully try to make the video bigger also.
 
 Full-screen and theatre mode are only of acceptable performance on high-spec G5 systems, and only in standard definition. You should leave the video windowed on lower-end G5 systems and all G4 systems.
 
-## Should I turn MediaSource Extensions (MSE) on?
 ## How can I play YouTube video at a lower resolution?
 
-There are two supported types of WebM video: VP8, the older technology, which is less computationally intense but provides poorer bitrates (comparable to H.264), and VP9, a newer technology that can offer better resolution in less space but requires more work to decode it (comparable to H.265/HEVC).
+Playing YouTube videos at lower resolutions can dramatically improve performance at the cost of lower quality. Low-spec G4 systems may perform substantially better at 144p, for example. On the other hand, a Quad G5 can usually manage 360p and sometimes 480p with minor numbers of dropped frames. The best resolution will vary based on your system.
 
-VP9 YouTube video requires Media Source Extensions (MSE) and has been officially supported since TenFourFox 45.5. VP8 video has been supported since TenFourFox 4. TenFourFox offers custom AltiVec acceleration for both VP8 and VP9 on all G4 and G5 systems. VP8 YouTube video is usually offered only at 360p resolution, while VP9 YouTube video with MSE allows you to choose from several resolutions, usually 144p, 240p, 360p and 480p (as well as HD resolutions, which we do _not_ recommend). Note that if you use MSE/VP9, YouTube will select 360p resolution by default. This bitrate is too high for the majority of our older machines which is why we warn it may be slower.
+By default, YouTube plays VP9 video at 360p on TenFourFox. If you want to change this, follow these steps:
 
-**The correct choice depends on your individual computer.** Some systems can only play lower resolution video well, and _should_ have MSE turned on so you can choose a low-resolution VP9 stream. On the other hand, many G4 systems play VP8 video rather better than VP9, while late-model G5 systems and the Quad G5 perform better in VP9 and can use the higher 480p resolution.
-
-Currently, TenFourFox ships with MSE _disabled_, which will use VP8 video. 
-
-**To use VP8 video**, go to Preferences and select the TenFourFox preference pane, and make sure the MSE option is _not_ checked (which is the default). Reload any open video pages.
-
-**To use VP9 video and select a resolution:**
-
-* Go to Preferences and select the TenFourFox preference pane, and make sure the MSE option _is_ checked. Reload any open video pages.
+* Go to Preferences and select the TenFourFox preference pane, and make sure the MSE option is checked. Reload any open video pages.
 * To select a lower resolution instead of 360p:
     * **If the video autoplays, _click it once_ to pause it** (or use one of the Firefox autoplay disabler extensions).
     * Click the gear icon on the video.
     * Choose the desired resolution.
     * Resume the video. There may be a pause while the new resolution buffers.
 
-Here are our recommendations for various configurations which should give you a basic idea of what to expect from your own system. _Good_ means audio rarely, if ever, skips, and the video infrequently pauses. _Max_ still has good audio, but video pauses may be somewhat longer, and is the limit of what we would consider reasonable to watch. Your mileage may vary. _Performance_ refers to the CPU Performance setting in Energy Saver (if the machine does not allow setting this, we just say "n/a").
+## Should I turn MediaSource Extensions (MSE) off?
 
-System | Performance | VP8 | 144p | 240p | 360p | 480p | Advise
------- | ----------- |:---:|:----:|:----:|:----:|:----:| ------
-1.0GHz iMac G4* | n/a | poor | max | | | | MSE on, 144p
-1.33GHz iBook G4 | Reduced | poor | max | | | | MSE on, 144p
-// | Highest | acceptable | good | max | | | MSE off (use VP8)
-1.67GHz DLSD PowerBook G4 | n/a | acceptable | good | max | | | MSE off (use VP8)
-2.5GHz Quad G5 | Reduced | good | good | good | max | | MSE on, 360p
-// | Highest | good | good | good | good | max | MSE on, 360p
+There are two supported types of WebM video: VP8, the older technology, which is less computationally intense but provides poorer bitrates (comparable to H.264), and VP9, a newer technology that can offer better resolution in less space but requires more work to decode it (comparable to H.265/HEVC).
 
-*This machine is not supported for video playback, but is included for comparison purposes.
+VP9 YouTube video requires Media Source Extensions (MSE) and has been officially supported since TenFourFox 45.5. VP8 video has been supported since TenFourFox 4. TenFourFox offers custom AltiVec acceleration for both VP8 and VP9 on all G4 and G5 systems. VP8 YouTube video is usually offered only at 360p resolution, while VP9 YouTube video with MSE allows you to choose from several resolutions, usually 144p, 240p, 360p and 480p (as well as HD resolutions, which we do _not_ recommend). 
+
+Many video sites, most notoriously YouTube, seem to require MSE with TenFourFox to play video, and MSE is more flexible with playback options. However, when MSE is disabled, VP8 is selected which can be faster. Test and see what works best for you. If you're not sure, leave it turned on for highest compatibility.
 
 ## High definition video really sucks!
 
