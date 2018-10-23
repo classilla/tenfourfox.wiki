@@ -1,5 +1,3 @@
-_This document covers a beta release and is subject to change_
-
 # Release notes for TenFourFox Feature Parity Release 10
 
 TenFourFox FPR10 is a feature, bugfix and security update. Please read the release notes below for important information on using the browser. We may periodically revise this document with late-breaking information, so check back for updates if you have difficulty.
@@ -56,7 +54,6 @@ Please note we cannot offer user support for these alternatives ourselves. [[Her
 ## What's fixed in this version of TenFourFox
 
 * All relevant security and stability fixes from Firefox ESR 60.3.0 ([issue 526](/classilla/tenfourfox/issues/526)).
-* Document-level `data:` URIs are now opaque-origin ([issue 525](/classilla/tenfourfox/issues/525)), reducing XSS risk.
 * MSE is now enabled by default ([issue 524](/classilla/tenfourfox/issues/524)), fixing a playback issue with YouTube. It can still be disabled from the TenFourFox preference pane. Note that some sites may no longer function with MSE disabled, and VP9 playback may be lower performance on some systems.
 * Additional entries added to the built-in basic adblock.
 
