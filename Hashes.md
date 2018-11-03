@@ -1,4 +1,4 @@
-**If there is not a padlock icon in the address bar or the address is not `https://github.com`, then this document could have been tampered with in-transit. Please verify that your browser securely accessed this document before using the hashes below.**
+**If there is not a padlock icon in the address bar or the address does not start with `https://github.com/`, then this document could have been tampered with in-transit. Please verify that your browser securely accessed this document before using the hashes below.**
 
 ## How to verify a TenFourFox package
 
@@ -39,6 +39,16 @@ RIPEMD160(TenFourFoxG5-FPR9.app.zip)= 5d2fb8d1080641228ba7c6b2247039fd338a7706
 
 ## Unstable release hashes
 
+### TenFourFox FPR11b1
+
+<pre>
+RIPEMD160(TenFourFoxDebug-FPR11b1.app.zip)= b20de4780ebd4e34ee790ea0dc418a4e8b665951
+RIPEMD160(TenFourFoxG3-FPR11b1.app.zip)= 07cd56ccb78b71db5476a36ee2ee0e6b50debab0
+RIPEMD160(TenFourFox7400-FPR11b1.app.zip)= aa6027ee4a224d9e0e18963f9cc13e803061819d
+RIPEMD160(TenFourFox7450-FPR11b1.app.zip)= cfb9489420c77b63d453e52510e325a41b9d5cbd
+RIPEMD160(TenFourFoxG5-FPR11b1.app.zip)= e8d0d3b3f532cee10b06aba5ad5f9a507d1c86a2
+</pre>
+
 ### TenFourFox FPR10b1
 
 <pre>
@@ -47,14 +57,4 @@ RIPEMD160(TenFourFoxG3-FPR10b1.app.zip)= 2211a29eaf71b5e5d5a5e74b6ad6f19b8a230cb
 RIPEMD160(TenFourFox7400-FPR10b1.app.zip)= 1be3c1560c54d7462cdd1e6827b4dd454bea7dd9
 RIPEMD160(TenFourFox7450-FPR10b1.app.zip)= 11b82ab46ac701ba9de619fa4bfcb071633d1fd5
 RIPEMD160(TenFourFoxG5-FPR10b1.app.zip)= 613d4f11abfa4f622a2d364c32388e82cd08b079
-</pre>
-
-### TenFourFox FPR9b3
-
-<pre>
-RIPEMD160(TenFourFoxDebug-FPR9b3.app.zip)= 537822660eb281dc024096a92be1855421802816
-RIPEMD160(TenFourFoxG3-FPR9b3.app.zip)= cdd840f1e6022dbfbef321d975e22079f6c48c8b
-RIPEMD160(TenFourFox7400-FPR9b3.app.zip)= 2ef5fa13a47c2f8cfb334ac59b93191921b4840b
-RIPEMD160(TenFourFox7450-FPR9b3.app.zip)= a5e3f3a2ce988d1f33d84266dc02c39e55cbd3d0
-RIPEMD160(TenFourFoxG5-FPR9b3.app.zip)= 408a83ade3dacf3be2b7fec1a0f669c66492d96b
 </pre>
