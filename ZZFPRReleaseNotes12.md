@@ -1,5 +1,3 @@
-_This document covers a beta release and is subject to change_
-
 # Release notes for TenFourFox Feature Parity Release 12
 
 TenFourFox FPR12 is a performance, bugfix and security update. Please read the release notes below for important information on using the browser. We may periodically revise this document with late-breaking information, so check back for updates if you have difficulty.
