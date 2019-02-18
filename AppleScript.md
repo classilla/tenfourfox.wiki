@@ -140,7 +140,7 @@ Tabs can be referred to by index, but the index may change when the tab is close
 ```
 (* this acts weird *)
 repeat with t in every tab of front browser window
-	close
+	close t
 end repeat
 ```
 
