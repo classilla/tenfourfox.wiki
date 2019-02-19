@@ -2,7 +2,7 @@ _This document covers a beta release and is subject to change_
 
 # Release notes for TenFourFox Feature Parity Release 13
 
-TenFourFox FPR12 is a feature, performance and security update. Please read the release notes below for important information on using the browser. We may periodically revise this document with late-breaking information, so check back for updates if you have difficulty.
+TenFourFox FPR13 is a feature, performance and security update. Please read the release notes below for important information on using the browser. We may periodically revise this document with late-breaking information, so check back for updates if you have difficulty.
 
 ## System requirements
 
@@ -50,7 +50,7 @@ Please note we cannot offer user support for these alternatives ourselves. [[Her
 
 ## What's new in this version of TenFourFox
 
-* Basic support for WebP images ([issue 501](/classilla/tenfourfox/issues/501)). The current implementation supports lossy, lossless, transparent and colour-managed WebP image files, but animated images are not yet supported.
+* Basic support for WebP images ([issue 501](/classilla/tenfourfox/issues/501)). The current implementation supports lossy, lossless, transparent and colour-managed WebP image files, but animated images are not yet supported and will appear blank.
 * Support for basic AppleScript automation of the browser ([issue 164](/classilla/tenfourfox/issues/164)); see [[AppleScript]] for how to use AppleScript to control TenFourFox.
 * Adjustment to idle timeout to improve responsiveness ([issue 516])(/classilla/tenfourfox/issues/516)).
 
