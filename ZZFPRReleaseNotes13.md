@@ -52,7 +52,7 @@ Please note we cannot offer user support for these alternatives ourselves. [[Her
 
 * Basic support for WebP images ([issue 501](/classilla/tenfourfox/issues/501)). The current implementation supports lossy, lossless, transparent and colour-managed WebP image files, but animated images are not yet supported and will appear blank.
 * Support for basic AppleScript automation of the browser ([issue 164](/classilla/tenfourfox/issues/164)); see [[AppleScript]] for how to use AppleScript to control TenFourFox.
-* Adjustment to idle timeout to improve responsiveness ([issue 516])(/classilla/tenfourfox/issues/516)).
+* Adjustment to idle timeout to improve responsiveness ([issue 516](/classilla/tenfourfox/issues/516)).
 
 ## What's fixed in this version of TenFourFox
 
