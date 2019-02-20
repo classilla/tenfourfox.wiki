@@ -87,6 +87,9 @@ You can also get what the user currently has selected in the window which your s
 
 ```
 tell application "TheApp"
+	repeat while (current tab of front browser window is busy)
+		delay 1
+	end repeat
 	display dialog ("" & selected of current tab of front browser window)
 end tell
 ```
