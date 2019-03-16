@@ -1,5 +1,3 @@
-_This document covers a beta release and is subject to change_
-
 # Release notes for TenFourFox Feature Parity Release 13
 
 TenFourFox FPR13 is a feature, performance and security update. Please read the release notes below for important information on using the browser. We may periodically revise this document with late-breaking information, so check back for updates if you have difficulty.
@@ -57,6 +55,7 @@ Please note we cannot offer user support for these alternatives ourselves. [[Her
 ## What's fixed in this version of TenFourFox
 
 * All relevant security and stability fixes from Firefox ESR 60.6.0 ([issue 546](/classilla/tenfourfox/issues/546)).
+* A correctness fix for the MP3 decoder ([issue 548](/classilla/tenfourfox/issues/548)).
 
 ## Known issues specific to TenFourFox
 
