@@ -14,9 +14,18 @@ _Type a single space after the text above._ Then, drag the `.zip` file you downl
 
 Verify it in the table below (make sure you are looking at the right version and filename). If this matches, you can be very confident that your browser was downloaded correctly and was not tampered with during transit. You can continue with decompressing and installing it at this point.
 
-Only the last two versions are displayed. You should always use the most current version if you are in a security-sensitive situation.
+Only the last two major versions are displayed. You should always use the most current version if you are in a security-sensitive situation.
 
 ## Stable release hashes
+
+### TenFourFox FPR13 SPR1
+
+<pre>
+RIPEMD160(TenFourFoxG3-FPR13.1.app.zip)= f85e902747d3ceccbbea6fe9800abbf12c476dc5
+RIPEMD160(TenFourFox7400-FPR13.1.app.zip)= ee4bb0eb3b55e51f0ef66b27d043eabb0a63cc00
+RIPEMD160(TenFourFox7450-FPR13.1.app.zip)= 25db6c9d71c814fe9404b3f954d9c925a3f833c4
+RIPEMD160(TenFourFoxG5-FPR13.1.app.zip)= 92c28aee58a0a1f70455daae1aabef0dbae5629f
+</pre>
 
 ### TenFourFox FPR13
 
@@ -59,4 +68,3 @@ RIPEMD160(TenFourFox7400-FPR12b1.app.zip)= 8042c2757f636535f1aa9de44931292018e2f
 RIPEMD160(TenFourFox7450-FPR12b1.app.zip)= 4186f66a23f40dcbf6b011001ae1c155d6395512
 RIPEMD160(TenFourFoxG5-FPR12b1.app.zip)= 5d2a2c3b1a85040aaebd611eed712d070fde6015
 </pre>
-
