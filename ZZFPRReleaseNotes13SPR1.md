@@ -47,7 +47,7 @@ Please note we cannot offer user support for these alternatives ourselves. [[Her
 
 ## What's fixed in this version of TenFourFox
 
-* Hardening against security issues identified in Pwn2Own ([MFSA 2019-09](https://www.mozilla.org/en-US/security/advisories/mfsa2019-09/), including Mozilla bugs 1537924 and 153806).
+* Hardening against security issues identified in Pwn2Own ([MFSA 2019-09](https://www.mozilla.org/en-US/security/advisories/mfsa2019-09/), including Mozilla bugs 1537924 and 1538006).
 
 If you are upgrading from FPR12 or earlier, read the [[original FPR13 release notes|ZZFPRReleaseNotes13]] for other changes in FPR13.
 
