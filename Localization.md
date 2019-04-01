@@ -133,9 +133,9 @@ Some strings differ from the Intel Firefox version because we have our own updat
 * `browser/chrome/`(language)`/locale/browser/TenFourFox.dtd` and `TenFourFox.properties` contain strings of features to be added to 10.4Fx at a later stage. Copy these files over from 10.4Fx and translate the strings to your language.
 
 * `browser/chrome/`(language)`/locale/browser/aboutDialog.dtd`: this is TenFourFox's own dialog, so use that instead of the Intel Firefox version which is incompatible. Translate the strings (it's sufficient to translate the strings that are actually shown in TenFourFox; we don't use the update mechanism in the dialog).
- 
-     In Aurora/Alpha versions, the About dialog will show different strings. Check that you translated all of them, or just leave them in English since these versions aren't meant for general release anyway.
 
+* `browser/chrome/`(language)`/locale/`(language)`/devtools/client/storage.properties`: Add the string table.headers.cookies.sameSite=sameSite
+ 
 ## 10. The AppleScript
 
 The script does the automatic replacing and re-writing in the TenFourFox application and the Firefox user profile. This script was originally taken and modified from the Open(Libre)Office langpack installer.
