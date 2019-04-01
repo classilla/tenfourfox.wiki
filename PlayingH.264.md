@@ -18,7 +18,7 @@ Don't attempt to play HD video with TenFourFox in any format; the result will li
 
 1. Download the latest version [from SourceForge](https://sourceforge.net/projects/tenfourfox/files/addons/mp4/). The version numbers correspond to the release of the Enabler and the embedded version of the `ffmpeg` libraries. New versions are released intermittently. Make sure to get the proper version for your computer (G5 for all G5 systems; 7450 for all supported G4 machines).
 
-1. Quit TenFourFox.
+1. Quit TenFourFox and any open foxboxes.
 
 1. Run the Enabler. The Enabler will check you're running it on the right CPU and remind you to quit the browser if you have not already done so, and if you have ever installed the libraries before, it will verify you want to overwrite them with the new version.
 
