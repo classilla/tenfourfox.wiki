@@ -1,5 +1,3 @@
-_This document covers a beta release and is subject to change_
-
 # Release notes for TenFourFox Feature Parity Release 14
 
 TenFourFox FPR14 is a feature, performance and security update. Please read the release notes below for important information on using the browser. We may periodically revise this document with late-breaking information, so check back for updates if you have difficulty.
@@ -56,6 +54,8 @@ Please note we cannot offer user support for these alternatives ourselves. [[Her
 
 * Malicious sites are limited to three authentication prompts per docshell to prevent modal windows from locking up the browser ([issue 547](/classilla/tenfourfox/issues/547)).
 * All relevant security and stability fixes from Firefox ESR 60.7.0 ([issue 551](/classilla/tenfourfox/issues/551)).
+* A bug in AppleScript support where `current tab` may not reference the proper tab has been fixed ([issue 552](/classilla/tenfourfox/issues/552)).
+* The font blacklist has been updated ([issue 556](/classilla/tenfourfox/issues/556)).
 
 ## Known issues specific to TenFourFox
 
