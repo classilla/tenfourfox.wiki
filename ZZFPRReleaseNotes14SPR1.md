@@ -46,8 +46,7 @@ Please note we cannot offer user support for these alternatives ourselves. [[Her
 
 ## What's fixed in this version of TenFourFox
 
-* A vulnerability in the JavaScript JIT found exploited in the wild ([MFSA 2019-18]
-(https://www.mozilla.org/en-US/security/advisories/mfsa2019-18/)) has been repaired ([issue 561](/classilla/tenfourfox/issues/561), Mozilla bug 1544386).
+* A vulnerability in the JavaScript JIT found exploited in the wild ([MFSA 2019-18](https://www.mozilla.org/en-US/security/advisories/mfsa2019-18/)) has been repaired ([issue 561](/classilla/tenfourfox/issues/561), Mozilla bug 1544386).
 
 If you are upgrading from FPR13 or earlier, read the [[original FPR14 release notes|ZZFPRReleaseNotes14]] for other changes in FPR14.
 
