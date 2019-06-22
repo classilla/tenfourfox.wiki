@@ -47,6 +47,16 @@ RIPEMD160(TenFourFoxG5-FPR13.1.app.zip)= 92c28aee58a0a1f70455daae1aabef0dbae5629
 
 ## Unstable release hashes
 
+### TenFourFox FPR15b1
+
+<pre>
+RIPEMD160(TenFourFoxDebug-FPR15b1.app.zip)= 471ebe53ad49022865aac4bb3d0edc18566658ea
+RIPEMD160(TenFourFoxG3-FPR15b1.app.zip)= a8c0cf4d9260b231fb78e9171bca7e353aa76331
+RIPEMD160(TenFourFox7400-FPR15b1.app.zip)= 01d4b7ec593998b1f67036bc80469da7d34e01f1
+RIPEMD160(TenFourFox7450-FPR15b1.app.zip)= 9a33b8da506386b38ce63f784076f34768c4ca80
+RIPEMD160(TenFourFoxG5-FPR15b1.app.zip)= 337215c8f21fdad42838b1c117d13b0752eab492
+</pre>
+
 ### TenFourFox FPR14b1
 
 <pre>
@@ -55,14 +65,4 @@ RIPEMD160(TenFourFoxG3-FPR14b1.app.zip)= 23d992f61eab6636820a04ad3bc258b6a08035a
 RIPEMD160(TenFourFox7400-FPR14b1.app.zip)= 7089f0a53a3095a2aa821c1a6d443fc5292e3529
 RIPEMD160(TenFourFox7450-FPR14b1.app.zip)= c245b89c1cda78f51fda8cf939865a0fdde5ca72
 RIPEMD160(TenFourFoxG5-FPR14b1.app.zip)= 79da0faf555dac51d92d4b3ae9beaa6bdb9a958e
-</pre>
-
-### TenFourFox FPR13b1
-
-<pre>
-RIPEMD160(TenFourFoxDebug-FPR13b1.app.zip)= b2152cd581c55ed4b81ccb1460edd4cc186169b5
-RIPEMD160(TenFourFoxG3-FPR13b1.app.zip)= 59f0a1dd9ca1af930062d97342917f4346d1df0d
-RIPEMD160(TenFourFox7400-FPR13b1.app.zip)= 4d48dd52c92ec29d06ecbcd6f76112022b71f7d0
-RIPEMD160(TenFourFox7450-FPR13b1.app.zip)= 51276c82bfb7ea6e896a3e65a184bb8fc327d45f
-RIPEMD160(TenFourFoxG5-FPR13b1.app.zip)= 15ce3e9863087b4be434be544e0cfcc0b18b3b2d
 </pre>
