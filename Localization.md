@@ -150,7 +150,7 @@ Also change the stated TenFourFox version(s) to the correct one(s) in:
 
 - `set TFFVersions to`
 
-Finally, change `set Localeident to`to your language.
+Finally, change `set Localeident to` to your language.
 
 The script does the following things:
 
