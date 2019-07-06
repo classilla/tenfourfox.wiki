@@ -35,7 +35,7 @@ The installer app package's `Contents` folder contains:
 
 - `/Resources/TFFlang.icns`: You can change that to your country's flag in Photoshop or just use the generic 10.4Fx icon.
 
-- `Info.plist`: Change strings inside to the 10.4Fx version that is supported.
+- `Info.plist`: Change values inside according to the language you want to use. Note that CFBundleName is only correctly displayed in Mac OS X 10.5.
 
 - An executable named something like `TenFourFox de`, etc. (change name to your language code). This is the executable that starts `bash` and the AppleScript.
 
@@ -139,6 +139,8 @@ Some strings differ from the Intel Firefox version because we have our own updat
 ## 10. The AppleScript
 
 The script does the automatic replacing and re-writing in the TenFourFox application and the Firefox user profile. This script was originally taken and modified from the Open(Libre)Office langpack installer.
+
+Note: In order to retain compatibility with 10.4 you can only use Mac OS Roman/ACSII characters; UTF 8 support was only added in 10.5. You should leave the installer script dialogs in English if the language you want to use cannot be displayed in Mac OS Roman characters.
 
 Translate the UI strings to your language. Also change the stated TenFourFox version(s) to the correct one(s) in:
 
