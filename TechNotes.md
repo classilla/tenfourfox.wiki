@@ -2,7 +2,7 @@ TenFourFox "10.4Fx" was designed to be as close to Mozilla sources as possible, 
 
 (This document covers only low-level and system features implemented or different in TenFourFox; new HTML5 and Web-facing features in the FPR releases that don't fall in those categories are not enumerated here.)
 
-* 10.4Fx only partially supports the Mozilla IPC system, and only insofar as it is needed to build. The actual IPC internals only work between threads and not processes. Electrolysis multi-process support is implemented due to limitations of the core operating system.
+* 10.4Fx only partially supports the Mozilla IPC system, and only insofar as it is needed to build. The actual IPC internals only work between threads and not processes. Electrolysis multi-process support is not implemented due to limitations of the core operating system.
 
 * Telemetry and crash reporting is disabled.
 
