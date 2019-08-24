@@ -1,4 +1,4 @@
-_This wiki page is updated for releases of the QuickTime Enabler. Please check back on this page for the most up-to-date information._
+_The QuickTime Enabler is deprecated but still supported. However, **there will be no future versions of the QTE.** If you are looking for a way to play H.264 and MPEG-4 video in TenFourFox, we recommend [[the MP4 Enabler|PlayingH.264]] instead._
 
 # Using the TenFourFox QuickTime Enabler
 
@@ -6,9 +6,7 @@ The TenFourFox QuickTime Enabler (hereafter the QTE) allows you to play selected
 
 For security considerations with QuickTime 7, [see this blog post](https://tenfourfox.blogspot.com/2012/05/security-blanket-blues.html).
 
-The QTE does _not_ play Flash applets, and is not a substitute for Flash. Sites that only allow video playback through Flash are not compatible with the QTE.
-
-The QTE is currently a beta release. It works for many media files, but you may experience minor bugs. **Please do not report URLs that don't work unless we specifically request you to. In general doing so doesn't help us, as the offending URL usually falls under one of the categories that the QTE cannot assist.**
+The QTE does _not_ play Flash applets, and is not a substitute for Flash. Sites that only allow video playback through Flash are not compatible with the QTE. In addition, sites that use TLS 1.1 encryption or later **will not work** with the QTE.
 
 ## Installing the QTE
 
@@ -56,7 +54,7 @@ If you have QuickTime Pro, you can then save the media file to disk to play late
 
 If you are on a page where you have a link to an audio or video file, you can right click on the link and select `Open Link in QuickTime`. The QTE will then get the target of the link, tell you the source URL it found, and then try to play it in QuickTime Player.
 
-There is no way the QTE can know what's on the other end, however, so use it only on links you reasonably believe are playable media files. JavaScript links and buttons, for example, don't work with this.
+There is no way the QTE can know what's on the other end, however, so use it only on links you reasonably believe are playable media files. For example, links and buttons that run JavaScript instead of going to a media resource won't work with this.
 
 If you have QuickTime Pro, you can then save the media file to disk to play later.
 
@@ -67,6 +65,8 @@ The QTE can also load images into QuickTime Player. The image does not have to b
 If you have QuickTime Pro, you can then save the image to disk to view later.
 
 ### Sites that _do not work_ with the QTE
+
+Sites that only offer an encrypted version of their site _will not work_ if the site uses TLS 1.1 or later.
 
 Sites that only offer video through Flash _will not work_ (example: CNN, Fox News), unless they offer an HTML5 option.
 
