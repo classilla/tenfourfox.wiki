@@ -1,5 +1,3 @@
-_This is a beta release and is subject to change_
-
 # Release notes for TenFourFox Feature Parity Release 16
 
 TenFourFox FPR16 is a performance, bugfix and security update. Please read the release notes below for important information on using the browser. We may periodically revise this document with late-breaking information, so check back for updates if you have difficulty.
@@ -58,6 +56,7 @@ Please note we cannot offer user support for these alternatives ourselves. [[Her
 * Asynchronous JavaScript functions now have a more useful error message for problem determination ([issue 521](/classilla/tenfourfox/issues/521)), and certain erroneous edge cases in the JavaScript parser have been corrected. Asynchronous functions are not currently supported by the browser.
 * Access to Firefox Sync has been restored ([issue 569](/classilla/tenfourfox/issues/569)). Remember: Sync support is "best effort." **Access to Firefox Sync may break at any time, and may not be repaired in a timely fashion, if at all.** For more information, [see the FAQ](/classilla/tenfourfox/wiki/AAATheFAQ#does-104fx-support-firefox-sync).
 * The font blacklist has been updated ([issue 566](/classilla/tenfourfox/issues/566)).
+* A correctness fix in the AltiVec text scanning code has been implemented ([issue 571](/classilla/tenfourfox/issues/571)).
 * Additional hosts have been added to the built-in adblock.
 
 ## Known issues specific to TenFourFox
