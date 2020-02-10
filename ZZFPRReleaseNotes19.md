@@ -1,8 +1,6 @@
-_This is a beta release and is subject to change_
-
 # Release notes for TenFourFox Feature Parity Release 19
 
-TenFourFox FPR19 is a feature, bugfix and security update. Please read the release notes below for important information on using the browser. We may periodically revise this document with late-breaking information, so check back for updates if you have difficulty.
+TenFourFox FPR19 is a feature, performance, bugfix and security update. Please read the release notes below for important information on using the browser. We may periodically revise this document with late-breaking information, so check back for updates if you have difficulty.
 
 **Starting with FPR18, TenFourFox moves to a four-week update cycle parallel with mainline Firefox.**
 
@@ -51,6 +49,7 @@ Please note we cannot offer user support for these alternatives ourselves. [[Her
 ## What's new in this version of TenFourFox
 
 * Updated cryptographic libraries, fixing various issues with sites requiring more recent ciphers ([issue 369](/classilla/tenfourfox/issues/369), [issue 481](/classilla/tenfourfox/issues/481), [issue 489](/classilla/tenfourfox/issues/489), [issue 576](/classilla/tenfourfox/issues/576)).
+* Improvements to URL bar performance ([issue 588](/classilla/tenfourfox/issues/588)).
 
 ## What's fixed in this version of TenFourFox
 
