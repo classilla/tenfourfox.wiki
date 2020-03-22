@@ -175,9 +175,9 @@ For these sites that mistakenly use the browser's "user agent string" to determi
 
 The current user agent setting is applied to all sites you visit, but you can change it at any time. **If a site doesn't seem to be working properly, make sure your user agent is set to the default before you report a bug.**
 
-## Does 10.4Fx support TLS 1.2?
+## Does 10.4Fx support TLS 1.2 or TLS 1.3?
 
-Yes, as well as TLS 1.0 and TLS 1.1 for legacy sites. TLS 1.3 support is being considered for a future version.
+Yes, as well as TLS 1.0 and TLS 1.1 for legacy sites. TLS 1.2 was first officially supported in TenFourFox 31.0. TLS 1.3 was first supported in FPR20. SSL 2 and 3 are no longer supported nor recommended.
 
 ## Does 10.4Fx support language packs?
 
