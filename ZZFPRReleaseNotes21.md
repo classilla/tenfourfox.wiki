@@ -1,5 +1,3 @@
-_This is a beta release and is subject to change_
-
 # Release notes for TenFourFox Feature Parity Release 21
 
 TenFourFox FPR21 is a performance, bugfix and security update. Please read the release notes below for important information on using the browser. We may periodically revise this document with late-breaking information, so check back for updates if you have difficulty.
@@ -55,7 +53,8 @@ Please note we cannot offer user support for these alternatives ourselves. [[Her
 
 ## What's fixed in this version of TenFourFox
 
-* All relevant security and stability fixes from Firefox ESR 68.7 ([issue 596](/classilla/tenfourfox/issues/596)).
+* All relevant security and stability fixes from Firefox ESR 68.7 ([issue 596](/classilla/tenfourfox/issues/596)), including fixes for CVE-2020-6819 and CVE-2020-6820.
+* Updates to the ATSUI font blocklist.
 
 ## Known issues specific to TenFourFox
 
