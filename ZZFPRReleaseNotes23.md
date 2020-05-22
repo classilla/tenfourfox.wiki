@@ -48,7 +48,7 @@ Please note we cannot offer user support for these alternatives ourselves. [[Her
 
 ## What's new in this version of TenFourFox
 
-* Improved DOM and CSP compatibility ([issue 601](/classilla/tenfourfox/issues/601), [issue 602](/classilla/tenfourfox/issues/602)).
+* Improved image and CSP compatibility ([issue 601](/classilla/tenfourfox/issues/601), [issue 602](/classilla/tenfourfox/issues/602)).
 * Improved JavaScript performance ([issue 603](/classilla/tenfourfox/issues/603)).
 
 ## What's fixed in this version of TenFourFox
