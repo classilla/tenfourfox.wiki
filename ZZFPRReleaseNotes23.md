@@ -1,8 +1,6 @@
-_This is a beta release and is subject to change_
-
 # Release notes for TenFourFox Feature Parity Release 23
 
-TenFourFox FPR22 is a performance, feature and security update. Please read the release notes below for important information on using the browser. We may periodically revise this document with late-breaking information, so check back for updates if you have difficulty.
+TenFourFox FPR23 is a performance, feature and security update. Please read the release notes below for important information on using the browser. We may periodically revise this document with late-breaking information, so check back for updates if you have difficulty.
 
 ## System requirements
 
