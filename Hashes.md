@@ -18,6 +18,16 @@ Only the last two major versions are displayed. You should always use the most c
 
 ## Stable release hashes
 
+### TenFourFox FPR24
+
+<pre>
+RIPEMD160(TenFourFoxDebug-FPR24.app.zip)= ef321e7e4e1995ed74bb3a4a99ad8d0d8d1a5b13
+RIPEMD160(TenFourFoxG3-FPR24.app.zip)= 5a8883b69472a7656e6ddc6ad508f869ebf63e89
+RIPEMD160(TenFourFox7400-FPR24.app.zip)= 4f9b274d1935fcea1411de527b21263c83814160
+RIPEMD160(TenFourFox7450-FPR24.app.zip)= ddc49e57cfa2d5fe5dda1e6779961f869423492a
+RIPEMD160(TenFourFoxG5-FPR24.app.zip)= 073a0476ebdb69ca02353336647c1b4dc588c596
+</pre>
+
 ### TenFourFox FPR23
 
 <pre>
@@ -26,16 +36,6 @@ RIPEMD160(TenFourFoxG3-FPR23.app.zip)= 059d5e02c0991ae687cc68c0219e805a6f534ae1
 RIPEMD160(TenFourFox7400-FPR23.app.zip)= 34ce3e01ab132e48a14bcc04e97088fc96057161
 RIPEMD160(TenFourFox7450-FPR23.app.zip)= f130ffe8a02725a0186b0b75ed09b4e3fb016834
 RIPEMD160(TenFourFoxG5-FPR23.app.zip)= 132380301836cddf5a61fec4cfb41e18f94c70f2
-</pre>
-
-### TenFourFox FPR22
-
-<pre>
-RIPEMD160(TenFourFoxDebug-FPR22.app.zip)= eeee8c1521cc70bf0486cdc3a25d5e56391d65f5
-RIPEMD160(TenFourFoxG3-FPR22.app.zip)= 37e78b3c2bc8efbabadfd9c37fbb33a292ecf9fd
-RIPEMD160(TenFourFox7400-FPR22.app.zip)= 06d6918a41dc961c2f7c112a72486a6184b06d9d
-RIPEMD160(TenFourFox7450-FPR22.app.zip)= 901f2c8ad3c5af102af2b33a0bb9062b1ff4b108
-RIPEMD160(TenFourFoxG5-FPR22.app.zip)= 264666bfbd1a0b2851afabff2b8723319cc81da1
 </pre>
 
 ## Unstable release hashes
