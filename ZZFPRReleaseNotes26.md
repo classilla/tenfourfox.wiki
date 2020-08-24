@@ -1,5 +1,3 @@
-_This is a beta release and is subject to change_
-
 # Release notes for TenFourFox Feature Parity Release 26
 
 TenFourFox FPR26 is a bugfix and security update. Please read the release notes below for important information on using the browser. We may periodically revise this document with late-breaking information, so check back for updates if you have difficulty.
@@ -49,7 +47,7 @@ Please note we cannot offer user support for these alternatives ourselves. [[Her
 ## What's fixed in this version of TenFourFox
 
 * Additional improvements to DOM workers ([issue 607](/classilla/tenfourfox/issues/607)).
-* All relevant security and stability fixes from Firefox ESR 68.12 ([issue 616](/classilla/tenfourfox/issues/616)).
+* All relevant security and stability fixes from Firefox ESR 68.12 and ESR 78.2 ([issue 616](/classilla/tenfourfox/issues/616)).
 
 ## Known issues specific to TenFourFox
 
