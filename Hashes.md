@@ -18,6 +18,16 @@ Only the last two major versions are displayed. You should always use the most c
 
 ## Stable release hashes
 
+### [TenFourFox FPR27](https://github.com/classilla/tenfourfox/wiki/ZZFPRReleaseNotes27)
+
+<pre>
+RIPEMD160(TenFourFoxDebug-FPR27.app.zip)= d4196194faf73bae8c816831016148780707b7ca
+RIPEMD160(TenFourFoxG3-FPR27.app.zip)= d6640ece369b17380be91c09f9fda1aedd2ca5a8
+RIPEMD160(TenFourFox7400-FPR27.app.zip)= 2103f711d095fd0ba860ab8988de7fcdf2966d26
+RIPEMD160(TenFourFox7450-FPR27.app.zip)= b8efe620c1ce04902039bdf1af562a30fd39f1ea
+RIPEMD160(TenFourFoxG5-FPR27.app.zip)= 14f30228d54a84ddffe63b6c2145386ef7a44be8
+</pre>
+
 ### [TenFourFox FPR26](https://github.com/classilla/tenfourfox/wiki/ZZFPRReleaseNotes26)
 
 <pre>
@@ -26,16 +36,6 @@ RIPEMD160(TenFourFoxG3-FPR26.app.zip)= 891a3d122b5cddb21702437a8f2b0baae5b1dc7e
 RIPEMD160(TenFourFox7400-FPR26.app.zip)= fb328d3ebf85fa1b0332206378cbc23bcf0c539a
 RIPEMD160(TenFourFox7450-FPR26.app.zip)= 7117381fe696398315aaa7be6f1d864e69bc6d36
 RIPEMD160(TenFourFoxG5-FPR26.app.zip)= de4244b7365188f2754f8960b8c12bf1728737f2
-</pre>
-
-### [TenFourFox FPR25](https://github.com/classilla/tenfourfox/wiki/ZZFPRReleaseNotes25)
-
-<pre>
-RIPEMD160(TenFourFoxDebug-FPR25.app.zip)= c0f7a8f7c9abe13fcdf6b718f6fe6a52b68923ad
-RIPEMD160(TenFourFoxG3-FPR25.app.zip)= b7f7915df83240b546a606325780f951ba920a70
-RIPEMD160(TenFourFox7400-FPR25.app.zip)= a9faef73f500d8aeca99ec7966f49ac79ffd6e6e
-RIPEMD160(TenFourFox7450-FPR25.app.zip)= 17c3f5997ce045a577f35f307de9f9ad40a30337
-RIPEMD160(TenFourFoxG5-FPR25.app.zip)= 3f4143cd6ccaaede82ae966ed2dc1590526cef48
 </pre>
 
 ## Unstable release hashes
