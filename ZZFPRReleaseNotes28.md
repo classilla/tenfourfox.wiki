@@ -47,7 +47,7 @@ Please note we cannot offer user support for these alternatives ourselves. [[Her
 
 ## What's new in this version of TenFourFox
 
-* You can now globally enable or disable JavaScript directly from the tools menu ([issue 623](/classilla/tenfourfox/issues/623)).
+* You can now globally enable or disable JavaScript directly from the Tools menu ([issue 623](/classilla/tenfourfox/issues/623)).
 * Improvements to built-in Reader View ([issue 624](/classilla/tenfourfox/issues/624)), a lightweight mode for blogs, articles, news and many other sites. Reader View can be entered by clicking the "book" icon in the address bar, or by right-clicking a URL and selecting "Open in New Tab, Enter Reader View."
 
 ## What's fixed in this version of TenFourFox
@@ -55,7 +55,7 @@ Please note we cannot offer user support for these alternatives ourselves. [[Her
 * Improvements to layout and wrapping ([issue 612](/classilla/tenfourfox/issues/612)).
 * Fixes the correct filename in downloads from certain sites ([issue 626](/classilla/tenfourfox/issues/626)).
 * Performance and security improvements to the internal cryptography library ([issue 627](/classilla/tenfourfox/issues/627)).
-* All relevant security and stability fixes from Firefox ESR 78.3 ([issue 628](/classilla/tenfourfox/issues/628)).
+* All relevant security and stability fixes from Firefox ESR 78.4 ([issue 628](/classilla/tenfourfox/issues/628)).
 * Additional hosts added to basic adblock.
 
 ## Known issues specific to TenFourFox
