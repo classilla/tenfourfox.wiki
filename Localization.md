@@ -138,7 +138,7 @@ Some strings differ from the Intel Firefox version because we have our own updat
 
 * `browser/chrome/`(language)`/locale/browser/browser.dtd`: Add 
 `<!ENTITY JavascriptToggleCmd.label    "Enable JavaScript">`
-in your language (after after `<!ENTITY loopMenuItem.accesskey…`)
+in your language (after `<!ENTITY loopMenuItem.accesskey…`)
  
 ## 10. The AppleScript
 
