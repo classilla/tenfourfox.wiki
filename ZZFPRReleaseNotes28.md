@@ -1,6 +1,5 @@
-_This is a beta release and is subject to change_
-
 # Release notes for TenFourFox Feature Parity Release 28
+
 TenFourFox FPR28 is a feature, bugfix and security update. Please read the release notes below for important information on using the browser. We may periodically revise this document with late-breaking information, so check back for updates if you have difficulty.
 
 ## System requirements
@@ -47,7 +46,6 @@ Please note we cannot offer user support for these alternatives ourselves. [[Her
 
 ## What's new in this version of TenFourFox
 
-* You can now globally enable or disable JavaScript directly from the Tools menu ([issue 623](/classilla/tenfourfox/issues/623)).
 * Improvements to built-in Reader View ([issue 624](/classilla/tenfourfox/issues/624)), a lightweight mode for blogs, articles, news and many other sites. Reader View can be entered by clicking the "book" icon in the address bar, or by right-clicking a URL and selecting "Open in New Tab, Enter Reader View."
 
 ## What's fixed in this version of TenFourFox
