@@ -139,6 +139,35 @@ Some strings differ from the Intel Firefox version because we have our own updat
 * `browser/chrome/`(language)`/locale/browser/browser.dtd`: Add 
 `<!ENTITY JavascriptToggleCmd.label    "Enable JavaScript">`
 in your language (after `<!ENTITY loopMenuItem.accesskey…`)
+
+* `browser/chrome/`(language)`/locale/browser/browser.dtd`: Add
+`<!ENTITY toggleReaderMode.label "Toggle Reader Mode">` (leave English)
+`<!ENTITY toggleReaderMode.key "R">`
+(after `<!ENTITY showAllTabsCmd.accesskey "z">`)
+
+* `browser/locales/`(language)`/chrome/browser/browser.properties`: Add 
+`# LOCALIZATION NOTE (reader-mode-button.tooltip):`
+`# %S is the keyboard shortcut for entering/exiting reader view`
+`reader-mode-button.tooltip=Toggle reader view (%S)`
+in your language (after `pasteAndGo.label=Paste & Go`)
+
+* `browser/chrome/en-US/locale/browser/browser.dtd`
+add
+`<!ENTITY mediaPlaybackRate050x2.label "Slow (0.5×)">`
+`<!ENTITY mediaPlaybackRate050x2.accesskey "S">`
+`<!ENTITY mediaPlaybackRate100x2.label "Normal">`
+`<!ENTITY mediaPlaybackRate100x2.accesskey "N">`
+`<!ENTITY mediaPlaybackRate125x2.label "Fast (1.25×)">`
+`<!ENTITY mediaPlaybackRate125x2.accesskey "F">`
+`<!ENTITY mediaPlaybackRate150x2.label "Faster (1.5×)">`
+`<!ENTITY mediaPlaybackRate150x2.accesskey "a">`
+`<!-- LOCALIZATION NOTE: "Ludicrous" is a reference to the
+movie "Space Balls" and is meant to say that this speed is very
+fast. -->`
+`<!ENTITY mediaPlaybackRate200x2.label "Ludicrous (2×)">`
+`<!ENTITY mediaPlaybackRate200x2.accesskey "L">`
+in your language (and remove old mediaPlaybackRate labels and accesskeys if present)
+
  
 ## 10. The AppleScript
 
