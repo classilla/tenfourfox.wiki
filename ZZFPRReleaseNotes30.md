@@ -1,5 +1,3 @@
-_This is a beta release and is subject to change_
-
 # Release notes for TenFourFox Feature Parity Release 30
 
 TenFourFox FPR30 is a performance, bugfix and security update. Please read the release notes below for important information on using the browser. We may periodically revise this document with late-breaking information, so check back for updates if you have difficulty.
