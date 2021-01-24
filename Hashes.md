@@ -18,24 +18,24 @@ Only the last two major versions are displayed. You should always use the most c
 
 ## Stable release hashes
 
+### [TenFourFox FPR30 SPR1](https://github.com/classilla/tenfourfox/wiki/ZZFPRReleaseNotes30SPR1)
+
+<pre>
+RIPEMD160(TenFourFoxDebug-FPR30.1.app.zip)= 29e85999f12628e7c485f6c2022ef80a60e9657f
+RIPEMD160(TenFourFoxG3-FPR30.1.app.zip)= a72652592c50decda16f6472c2b1a3402363ae28
+RIPEMD160(TenFourFox7400-FPR30.1.app.zip)= f310095c898bba1b873b54ffd74ee178c396754d
+RIPEMD160(TenFourFox7450-FPR30.1.app.zip)= de64b61ca48ffebc8161a9ad9a8a12755bf356d0
+RIPEMD160(TenFourFoxG5-FPR30.1.app.zip)= 206f699d74c5cbaf87b0e4c7f7d86db63081f57d
+</pre>
+
 ### [TenFourFox FPR30](https://github.com/classilla/tenfourfox/wiki/ZZFPRReleaseNotes30)
 
 <pre>
-RIPEMD160(TenFourFoxDebug-FPR30.app.zip)= 6c8ca6fddb31206dd2367d2dc3ac6be5b103a3e6
-RIPEMD160(TenFourFoxG3-FPR30.app.zip)= 70bdb878e06636a72510e253cac8d30b6ff27757
-RIPEMD160(TenFourFox7400-FPR30.app.zip)= 735ed710a25e7fef1068f5588b609d98c4d6e641
-RIPEMD160(TenFourFox7450-FPR30.app.zip)= 8311a0b56b25c8de33a11a85160e5367a1b3a756
-RIPEMD160(TenFourFoxG5-FPR30.app.zip)= 289a14417f2227adbedece20da1c09bf7d57579f
-</pre>
-
-### [TenFourFox FPR29](https://github.com/classilla/tenfourfox/wiki/ZZFPRReleaseNotes29)
-
-<pre>
-RIPEMD160(TenFourFoxDebug-FPR29.app.zip)= 8dcca7f7e5215c9397343863cb4e4d2c784b7455
-RIPEMD160(TenFourFoxG3-FPR29.app.zip)= e5d595afaaa3c6ddc1461d7055378b521e51bbf9
-RIPEMD160(TenFourFox7400-FPR29.app.zip)= 190921e1387110dc66d163759f463d446d159adb
-RIPEMD160(TenFourFox7450-FPR29.app.zip)= 5dd57a4b2621815d06c734464ccd8d189d1d8ec1
-RIPEMD160(TenFourFoxG5-FPR29.app.zip)= 8f01c116ea0e9c467db413f9c78f7b83f7bda638
+RIPEMD160(TenFourFoxDebug-FPR30b1.app.zip)= 6c8ca6fddb31206dd2367d2dc3ac6be5b103a3e6
+RIPEMD160(TenFourFoxG3-FPR30b1.app.zip)= 70bdb878e06636a72510e253cac8d30b6ff27757
+RIPEMD160(TenFourFox7400-FPR30b1.app.zip)= 735ed710a25e7fef1068f5588b609d98c4d6e641
+RIPEMD160(TenFourFox7450-FPR30b1.app.zip)= 8311a0b56b25c8de33a11a85160e5367a1b3a756
+RIPEMD160(TenFourFoxG5-FPR30b1.app.zip)= 289a14417f2227adbedece20da1c09bf7d57579f
 </pre>
 
 ## Unstable release hashes
