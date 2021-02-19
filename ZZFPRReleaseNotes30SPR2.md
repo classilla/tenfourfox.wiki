@@ -1,4 +1,4 @@
-# Release notes for TenFourFox Feature Parity Release "30.1" (SPR 2)
+# Release notes for TenFourFox Feature Parity Release "30.2" (SPR 2)
 
 TenFourFox FPR30 SPR2 is a stability and security update. Please read the release notes below for important information on using the browser. We may periodically revise this document with late-breaking information, so check back for updates if you have difficulty.
 
