@@ -18,6 +18,16 @@ Only the last two major versions are displayed. You should always use the most c
 
 ## Stable release hashes
 
+### [TenFourFox FPR31](https://github.com/classilla/tenfourfox/wiki/ZZFPRReleaseNotes31)
+
+<pre>
+RIPEMD160(TenFourFoxDebug-FPR31.app.zip)= fcfcb0e8ba75df68157cee41660c8fe3d1c51b96
+RIPEMD160(TenFourFoxG3-FPR31.app.zip)= 612a30702d21760c0b5de3a2d7f47578d26e305d
+RIPEMD160(TenFourFox7400-FPR31.app.zip)= dd83a6ebf3dc3e8f5a6e186ae77ef130e6b16e90
+RIPEMD160(TenFourFox7450-FPR31.app.zip)= 108614b0ca3afbe4263f2600fdf00f041faeac07
+RIPEMD160(TenFourFoxG5-FPR31.app.zip)= 7c198d4330fa0ba4aa4cefbbb483e5dd5bfe133f
+</pre>
+
 ### [TenFourFox FPR30 SPR2](https://github.com/classilla/tenfourfox/wiki/ZZFPRReleaseNotes30SPR2)
 
 <pre>
@@ -26,16 +36,6 @@ RIPEMD160(TenFourFoxG3-FPR30.2.app.zip)= d117d9e4e1069d5d81e6b4cdd143564518c2611
 RIPEMD160(TenFourFox7400-FPR30.2.app.zip)= f7f484ddd69db51af615f34c42011727e16a1b3f
 RIPEMD160(TenFourFox7450-FPR30.2.app.zip)= 770b1e4d3cca5a9fdbbd1adaab998d468a05343b
 RIPEMD160(TenFourFoxG5-FPR30.2.app.zip)= e00dfadbbd91b94a61a5095962b7c571e4e53dd6
-</pre>
-
-### [TenFourFox FPR30 SPR1](https://github.com/classilla/tenfourfox/wiki/ZZFPRReleaseNotes30SPR1)
-
-<pre>
-RIPEMD160(TenFourFoxDebug-FPR30.1.app.zip)= 29e85999f12628e7c485f6c2022ef80a60e9657f
-RIPEMD160(TenFourFoxG3-FPR30.1.app.zip)= a72652592c50decda16f6472c2b1a3402363ae28
-RIPEMD160(TenFourFox7400-FPR30.1.app.zip)= f310095c898bba1b873b54ffd74ee178c396754d
-RIPEMD160(TenFourFox7450-FPR30.1.app.zip)= de64b61ca48ffebc8161a9ad9a8a12755bf356d0
-RIPEMD160(TenFourFoxG5-FPR30.1.app.zip)= 206f699d74c5cbaf87b0e4c7f7d86db63081f57d
 </pre>
 
 ## Unstable release hashes
