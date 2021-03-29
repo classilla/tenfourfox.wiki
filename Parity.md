@@ -1,6 +1,4 @@
-TenFourFox "10.4Fx" was designed to be as close to Mozilla sources as possible, for as long as possible. Of course, since our code is not part of the Mozilla Mercurial repo and is simply a local commit, we can also confidently assume that other parts of the tree that we currently rely on for building will disappear as Mac OS X dissolves into that great mug of Cocoa in the sky. Some of this has already happened, but fortunately we have a plan.
-
-We define our support levels for 10.4Fx in terms of "parity," viz., how similar we are to the Mozilla repository we are based on. We've provisionally defined three levels of parity, as follows:
+TenFourFox "10.4Fx" was designed to be as close to Mozilla sources as possible, for as long as possible. We defined our support levels for 10.4Fx in terms of "parity," viz., how similar we are to the Mozilla repository we are based on. TenFourFox has three levels of parity, as follows:
 
 **Source parity**
 
