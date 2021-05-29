@@ -4,9 +4,9 @@ TenFourFox FPR32 is a feature, bugfix and security update. Please read the relea
 
 ## TenFourFox is switching to security updates only
 
-**FPR32 will be the final Feature Parity Release of TenFourFox.** After it is released on April 19, 2021, **security updates will continue until September 21, 2021.**
+**FPR32 will be the final Feature Parity Release of TenFourFox.** After it is released on April 19, 2021, **security updates will continue until October 5, 2021.**
 
-After September 21, 2021, although additional security updates may be made to the source code, users who wish to continue using the browser will need to compile it themselves or install a third-party build. After that date there will be no further official builds, user support, or any specific update schedule.
+After October 5, 2021, although additional security updates may be made to the source code, users who wish to continue using the browser will need to compile it themselves or install a third-party build. After that date there will be no further official builds, user support, or any specific update schedule.
 
 See [this blog post](http://tenfourfox.blogspot.com/2020/04/the-end-of-tenfourfox-and-what-ive.html) for more information and alternatives, visit the [TenFourFox Development Blog](http://tenfourfox.blogspot.com/) for more information on the transition, and read the [How To Build FPR wiki page](/classilla/tenfourfox/wiki/HowToBuildFPR) for steps to compile and run the browser from source.
 
