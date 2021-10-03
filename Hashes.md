@@ -1,3 +1,5 @@
+**No further official builds are planned. The hashes below will not be further updated.**
+
 **If there is not a padlock icon in the address bar or the address does not start with `https://github.com/`, then this document could have been tampered with in-transit. Please verify that your browser securely accessed this document before using the hashes below.**
 
 ## How to verify a TenFourFox package
@@ -18,6 +20,16 @@ Only the last two major versions are displayed. You should always use the most c
 
 ## Stable release hashes
 
+### [TenFourFox FPR32 (SPR5)](https://github.com/classilla/tenfourfox/wiki/ZZFPRReleaseNotes32)
+
+<pre>
+RIPEMD160(TenFourFoxDebug-FPR32.5.app.zip)= 62f6021dc9ea10a73ef9c199f562732abe978a22
+RIPEMD160(TenFourFoxG3-FPR32.5.app.zip)= 7f3cbb70ec0734c27d9a4b3f5b553080299c7644
+RIPEMD160(TenFourFox7400-FPR32.5.app.zip)= 4bb8b36bdbcb3d839a433353d9ce7a9e5c8a72a1
+RIPEMD160(TenFourFox7450-FPR32.5.app.zip)= aa2896c441a2750dab8e5f07d80a1c3b6f293a0d
+RIPEMD160(TenFourFoxG5-FPR32.5.app.zip)= d4b1cc4c6872c993d9907745ae342697529ce937
+</pre>
+
 ### [TenFourFox FPR32 (SPR4)](https://github.com/classilla/tenfourfox/wiki/ZZFPRReleaseNotes32)
 
 <pre>
@@ -26,14 +38,4 @@ RIPEMD160(TenFourFoxG3-FPR32.4.app.zip)= 67b4b24edb2bb501101860eb332fc88f00ea69b
 RIPEMD160(TenFourFox7400-FPR32.4.app.zip)= 357f595ab7e3b80f297067a7eb93bba9a9a953e4
 RIPEMD160(TenFourFox7450-FPR32.4.app.zip)= 6ec735328426e9427a497aa6819afd8112f523c9
 RIPEMD160(TenFourFoxG5-FPR32.4.app.zip)= 4413c344af6bf69fe86ff785f697abb2746ecb57
-</pre>
-
-### [TenFourFox FPR32 (SPR3)](https://github.com/classilla/tenfourfox/wiki/ZZFPRReleaseNotes32)
-
-<pre>
-RIPEMD160(TenFourFoxDebug-FPR32.3.app.zip)= 10c8419387dd6fcd67cbe1d9cb0a01dc22a3b1cf
-RIPEMD160(TenFourFoxG3-FPR32.3.app.zip)= db6f9cb28bda7dd6d052d8ee542d19c02a667b0a
-RIPEMD160(TenFourFox7400-FPR32.3.app.zip)= cde147b1db9e1722ecba98c492694109483d9b84
-RIPEMD160(TenFourFox7450-FPR32.3.app.zip)= 0ff6aec55087a4a8beea05df0f609e7459101efe
-RIPEMD160(TenFourFoxG5-FPR32.3.app.zip)= 4fc4157db8d1328acc4daf35afc1e21f63a08119
 </pre>
